@@ -1,0 +1,10 @@
+node_modules/
+www/vendor/
+android/
+ios/
+.env
+.env.local
+.vercel
+
+.vercel
+.env*

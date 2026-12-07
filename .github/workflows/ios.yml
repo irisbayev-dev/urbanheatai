@@ -1,0 +1,39 @@
+name: iOS Build (Unsigned)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm run build
+      - run: npx cap add ios
+      - run: npx capacitor-assets generate --ios || echo "icons skipped"
+      - run: npm run patch
+      - run: npx cap sync ios
+      - name: Build unsigned iOS archive
+        run: |
+          cd ios/App
+          xcodebuild -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -archivePath "$RUNNER_TEMP/UrbanHeatAI.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            archive
+          mkdir -p "$RUNNER_TEMP/Payload"
+          cp -R "$RUNNER_TEMP/UrbanHeatAI.xcarchive/Products/Applications/App.app" "$RUNNER_TEMP/Payload/"
+          cd "$RUNNER_TEMP"
+          zip -r UrbanHeatAI-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UrbanHeatAI-ios-unsigned-ipa
+          path: ${{ runner.temp }}/UrbanHeatAI-unsigned.ipa

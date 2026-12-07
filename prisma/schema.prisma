@@ -1,0 +1,196 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id              String   @id @default(cuid())
+  deviceId        String?  @unique
+  email           String?  @unique
+  passwordHash    String?
+  name            String   @default("Guest")
+  district        Int      @default(0)
+  avatarId        String   @default("sprout")
+  drops           Int      @default(0)
+  treesCount      Int      @default(0)
+  shrubsCount     Int      @default(0)
+  streakDays      Int      @default(0)
+  streakBest      Int      @default(0)
+  streakWilted    Boolean  @default(false)
+  lastWateredAt   DateTime?
+  xp              Int      @default(0)
+  waterLevel      Float    @default(70)
+  healthLevel     Float    @default(90)
+  unlockedAvatars String[] @default(["sprout", "leaf", "drop", "sun", "bug", "tree"])
+  ownedMerch      Json     @default("[]")
+  lang            String   @default("ru")
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  plots             Plot[]
+  territoryMembers  TerritoryMember[]
+  eventParticipants EventParticipant[]
+  messages          ChatMessage[]
+  reviews           Review[]
+  posts             Post[]
+  postLikes         PostLike[]
+}
+
+model Plot {
+  id             String   @id @default(cuid())
+  userId         String
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title          String?
+  district       Int      @default(0)
+  lat            Float
+  lng            Float
+  polygonGeoJson Json?
+  areaSqm        Float    @default(0)
+  ndviValue      Float?
+  temperatureC   Float?
+  stage          Int      @default(0)
+  health         Float    @default(90)
+  photoUrl       String?
+  createdAt      DateTime @default(now())
+
+  @@index([userId])
+}
+
+model Territory {
+  id             String   @id
+  name           Json
+  type           String
+  district       Int
+  points         Int      @default(0)
+  treesCount     Int      @default(0)
+  membersCount   Int      @default(0)
+  lat            Float?
+  lng            Float?
+  polygonGeoJson Json?
+  areaSqm        Float?
+  createdAt      DateTime @default(now())
+
+  members TerritoryMember[]
+  chats   ChatRoom[]
+}
+
+model TerritoryMember {
+  id          String    @id @default(cuid())
+  territoryId String
+  territory   Territory @relation(fields: [territoryId], references: [id], onDelete: Cascade)
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  joinedAt    DateTime  @default(now())
+
+  @@unique([territoryId, userId])
+  @@index([userId])
+}
+
+model VolunteerEvent {
+  id           String   @id
+  title        Json
+  district     Int
+  date         String
+  rewardDrops  Int      @default(30)
+  maxSpots     Int      @default(20)
+  currentSpots Int      @default(0)
+  createdAt    DateTime @default(now())
+
+  participants EventParticipant[]
+}
+
+model EventParticipant {
+  id        String         @id @default(cuid())
+  eventId   String
+  event     VolunteerEvent @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  checkedIn Boolean        @default(false)
+  joinedAt  DateTime       @default(now())
+
+  @@unique([eventId, userId])
+  @@index([userId])
+}
+
+model ChatRoom {
+  id          String     @id
+  title       Json
+  type        String     @default("group")
+  avatarId    String     @default("tree")
+  territoryId String?
+  territory   Territory? @relation(fields: [territoryId], references: [id], onDelete: SetNull)
+  createdAt   DateTime   @default(now())
+
+  messages ChatMessage[]
+}
+
+model ChatMessage {
+  id         String   @id @default(cuid())
+  roomId     String
+  room       ChatRoom @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  senderId   String?
+  sender     User?    @relation(fields: [senderId], references: [id], onDelete: SetNull)
+  senderName String
+  text       String
+  createdAt  DateTime @default(now())
+
+  @@index([roomId, createdAt])
+}
+
+model Review {
+  id        String   @id @default(cuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  userName  String
+  rating    Int
+  text      String
+  createdAt DateTime @default(now())
+}
+
+model Post {
+  id           String        @id @default(cuid())
+  authorId     String?
+  author       User?         @relation(fields: [authorId], references: [id], onDelete: SetNull)
+  authorName   String
+  authorAvatar String        @default("sprout")
+  district     Int           @default(0)
+  imageUrl     String        @default("")
+  caption      String
+  likesCount   Int           @default(0)
+  repostsCount Int           @default(0)
+  createdAt    DateTime      @default(now())
+
+  likes    PostLike[]
+  comments PostComment[]
+
+  @@index([createdAt])
+}
+
+model PostLike {
+  id        String   @id @default(cuid())
+  postId    String
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([postId, userId])
+  @@index([userId])
+}
+
+model PostComment {
+  id           String   @id @default(cuid())
+  postId       String
+  post         Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  authorName   String
+  authorAvatar String   @default("sprout")
+  text         String
+  createdAt    DateTime @default(now())
+
+  @@index([postId, createdAt])
+}

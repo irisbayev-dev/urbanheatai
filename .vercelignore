@@ -1,0 +1,10 @@
+node_modules
+flutter_app
+android
+ios
+.git
+.env
+.env.local
+.agents
+builds
+*.aab
