@@ -1,10 +1,9 @@
 node_modules/
 www/vendor/
-android/
-ios/
+/android/
+/ios/
 .env
 .env.local
 .vercel
-
-.vercel
 .env*
+builds/
