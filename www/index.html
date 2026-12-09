@@ -1789,7 +1789,7 @@ const fmtArea=a=>a>=1e4?(a/1e4).toFixed(2)+(lang==='en'?' ha':lang==='uz'?' ga':
 async function saveOrg(){const n=$('oName').value.trim(),os=$('oStatus');os.style.display='block';if(!n){os.textContent=t('tr_need');return}
  const hasPoly=$('oPoly').checked&&poly,c=hasPoly?center():null;
  const payload={deviceId:S.deviceId,name:n,type:$('oType').value,district:+$('oDist').value,lat:c?c.lat:null,lng:c?c.lon:null,polygonGeoJson:hasPoly?poly.toGeoJSON():undefined,areaSqm:hasPoly?Math.round(area()):null};
- const j=await apiFetch('/api/territories',{method:'POST',body:JSON.stringify(payload)});
+ const j=await apiFetch('/api/bootstrap?action=createTerritory',{method:'POST',body:JSON.stringify(payload)});
  if(j&&j.ok&&j.territory){S.myOrg=j.territory.id;save(false);os.textContent=t('tr_saved');$('oName').value='';await apiBootstrap()}else{os.textContent=t('auth_err_net')}}
 
 /* ================= VOLUNTEERS ================= */
@@ -1818,7 +1818,7 @@ let evFor=null;const evFile=document.createElement('input');evFile.type='file';e
 evFile.onchange=async()=>{const f=evFile.files[0];evFile.value='';const e=allEvents().find(x=>x.id===evFor);if(!f||!e)return;const im=await loadImg(f),cv=toCanvas(im,160),A=analyze(cv);
  if(isDup(ahash(cv))){toast(t('a_dup'));return}if(A.dark||!A.sharp){toast(A.dark?t('a_dark'):t('a_blur'));return}
  S.evDone[e.id]=Date.now();seasonAdd('events',1);addDrops(e.rew,'h_vol');renderVol();apiFetch('/api/events/'+encodeURIComponent(e.id)+'/join',{method:'POST',body:JSON.stringify({deviceId:S.deviceId,checkIn:true})})};
-async function saveEvent(){const n=$('eName').value.trim(),d=$('eDate').value;if(!n||!d){toast(t('tr_need'));return}const j=await apiFetch('/api/events',{method:'POST',body:JSON.stringify({title:n,district:+$('eDist').value,date:d,maxSpots:Math.max(2,+$('eSlots').value||10),rewardDrops:Math.max(5,Math.min(100,+$('eRew').value||30))})});if(j&&j.ok){$('eName').value='';toast(t('v_created'));await apiBootstrap()}else{toast(t('auth_err_net'))}}
+async function saveEvent(){const n=$('eName').value.trim(),d=$('eDate').value;if(!n||!d){toast(t('tr_need'));return}const j=await apiFetch('/api/bootstrap?action=createEvent',{method:'POST',body:JSON.stringify({title:n,district:+$('eDist').value,date:d,maxSpots:Math.max(2,+$('eSlots').value||10),rewardDrops:Math.max(5,Math.min(100,+$('eRew').value||30))})});if(j&&j.ok){$('eName').value='';toast(t('v_created'));await apiBootstrap()}else{toast(t('auth_err_net'))}}
 
 /* ================= RANK ================= */
 let rankMode='people',rvPick=0;

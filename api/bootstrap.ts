@@ -1,7 +1,9 @@
 import {
   applyCors,
+  ensureUserByDevice,
   getQueryParam,
   prisma,
+  readJsonBody,
   resolveUser,
   sanitizeUser,
   sendJson,
@@ -11,6 +13,86 @@ import {
 
 export default async function handler(req: ApiReq, res: ApiRes) {
   if (applyCors(req, res)) return;
+
+  if (req.method === 'POST') {
+    try {
+      const action = getQueryParam(req, 'action');
+      if (action === 'createTerritory') {
+        const body = await readJsonBody<{
+          deviceId?: string;
+          name?: string | string[];
+          type?: string;
+          district?: number;
+          lat?: number | null;
+          lng?: number | null;
+          polygonGeoJson?: unknown;
+          areaSqm?: number | null;
+        }>(req);
+        const rawName = Array.isArray(body.name)
+          ? body.name.map((s) => String(s ?? '').trim()).filter(Boolean)
+          : [String(body.name ?? '').trim()].filter(Boolean);
+        if (!rawName.length) return sendJson(res, 400, { error: 'Territory name is required' });
+        const nameArr = rawName.length === 3 ? rawName : [rawName[0], rawName[0], rawName[0]];
+        const allowedTypes = new Set(['school', 'company', 'mahalla', 'ngo']);
+        const type = allowedTypes.has(String(body.type)) ? String(body.type) : 'school';
+        const district = typeof body.district === 'number' ? Math.max(0, Math.min(11, Math.round(body.district))) : 0;
+        const id = 'org_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
+        const user = body.deviceId ? await ensureUserByDevice(body.deviceId.trim()) : null;
+        const territory = await prisma.$transaction(async (tx) => {
+          const created = await tx.territory.create({
+            data: {
+              id,
+              name: nameArr,
+              type,
+              district,
+              points: 0,
+              treesCount: 0,
+              membersCount: user ? 1 : 0,
+              lat: typeof body.lat === 'number' ? body.lat : null,
+              lng: typeof body.lng === 'number' ? body.lng : null,
+              polygonGeoJson: body.polygonGeoJson !== undefined ? (body.polygonGeoJson as object) : undefined,
+              areaSqm: typeof body.areaSqm === 'number' ? Math.max(0, body.areaSqm) : null,
+            },
+          });
+          if (user) {
+            await tx.territoryMember.create({ data: { territoryId: created.id, userId: user.id } });
+            await tx.chatRoom.create({
+              data: { id: `org_${created.id}`, title: nameArr, type: 'org', avatarId: 'sun', territoryId: created.id },
+            });
+          }
+          return created;
+        });
+        return sendJson(res, 201, { ok: true, territory });
+      }
+      if (action === 'createEvent') {
+        const body = await readJsonBody<{
+          title?: string | string[];
+          district?: number;
+          date?: string;
+          maxSpots?: number;
+          rewardDrops?: number;
+        }>(req);
+        const rawTitle = Array.isArray(body.title)
+          ? body.title.map((s) => String(s ?? '').trim()).filter(Boolean)
+          : [String(body.title ?? '').trim()].filter(Boolean);
+        const date = String(body.date ?? '').trim();
+        if (!rawTitle.length || !date) return sendJson(res, 400, { error: 'Event title and date are required' });
+        const titleArr = rawTitle.length === 3 ? rawTitle : [rawTitle[0], rawTitle[0], rawTitle[0]];
+        const district = typeof body.district === 'number' ? Math.max(0, Math.min(11, Math.round(body.district))) : 0;
+        const maxSpots = Math.max(2, Math.min(500, Math.round(Number(body.maxSpots) || 10)));
+        const rewardDrops = Math.max(5, Math.min(100, Math.round(Number(body.rewardDrops) || 30)));
+        const id = 'ev_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
+        const event = await prisma.volunteerEvent.create({
+          data: { id, title: titleArr, district, date, maxSpots, currentSpots: 0, rewardDrops },
+        });
+        return sendJson(res, 201, { ok: true, event });
+      }
+      return sendJson(res, 400, { error: 'Unknown action' });
+    } catch (err) {
+      return sendJson(res, 500, { error: err instanceof Error ? err.message : 'Server error' });
+    }
+  }
+
   if (req.method !== 'GET') {
     return sendJson(res, 405, { error: 'Method not allowed' });
   }
