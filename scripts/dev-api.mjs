@@ -22,10 +22,17 @@ const MIME = {
 const { default: bootstrapHandler } = await import('../api/bootstrap.ts');
 const { default: userSyncHandler } = await import('../api/user/sync.ts');
 const { default: plotsHandler } = await import('../api/plots.ts');
+const { default: territoriesHandler } = await import('../api/territories/index.ts');
 const { default: terrJoinHandler } = await import('../api/territories/[id]/join.ts');
+const { default: eventsHandler } = await import('../api/events/index.ts');
 const { default: evJoinHandler } = await import('../api/events/[id]/join.ts');
 const { default: chatMessagesHandler } = await import('../api/chats/[roomId]/messages.ts');
 const { default: reviewsHandler } = await import('../api/reviews.ts');
+const { default: postsHandler } = await import('../api/posts/index.ts');
+const { default: postLikeHandler } = await import('../api/posts/[id]/like.ts');
+const { default: postCommentsHandler } = await import('../api/posts/[id]/comments.ts');
+const { default: loginHandler } = await import('../api/auth/login.ts');
+const { default: registerHandler } = await import('../api/auth/register.ts');
 
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || '/', `http://localhost:${port}`);
@@ -37,6 +44,23 @@ const server = http.createServer(async (req, res) => {
     if (p === '/api/user/sync') return await userSyncHandler(req, res);
     if (p === '/api/plots') return await plotsHandler(req, res);
     if (p === '/api/reviews') return await reviewsHandler(req, res);
+    if (p === '/api/territories') return await territoriesHandler(req, res);
+    if (p === '/api/events') return await eventsHandler(req, res);
+    if (p === '/api/posts') return await postsHandler(req, res);
+    if (p === '/api/auth/login') return await loginHandler(req, res);
+    if (p === '/api/auth/register') return await registerHandler(req, res);
+
+    const postLikeMatch = p.match(/^\/api\/posts\/([^/]+)\/like$/);
+    if (postLikeMatch) {
+      req.query.id = decodeURIComponent(postLikeMatch[1]);
+      return await postLikeHandler(req, res);
+    }
+
+    const postCmtMatch = p.match(/^\/api\/posts\/([^/]+)\/comments$/);
+    if (postCmtMatch) {
+      req.query.id = decodeURIComponent(postCmtMatch[1]);
+      return await postCommentsHandler(req, res);
+    }
 
     const terrMatch = p.match(/^\/api\/territories\/([^/]+)\/join$/);
     if (terrMatch) {

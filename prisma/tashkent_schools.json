@@ -1,0 +1,5894 @@
+[
+  {
+    "id": "osm_node_1180419912",
+    "name": [
+      "Музыкальная школа",
+      "Musiqa maktabi",
+      "Musiqa maktabi"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.307575,
+    "lng": 69.307707
+  },
+  {
+    "id": "osm_node_2004078172",
+    "name": [
+      "филиал музыкальной школы №8",
+      "филиал музыкальной школы №8",
+      "филиал музыкальной школы №8"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.257807,
+    "lng": 69.157026
+  },
+  {
+    "id": "osm_node_4107186236",
+    "name": [
+      "Школа №321",
+      "Школа №321",
+      "Школа №321"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.274424,
+    "lng": 69.262587
+  },
+  {
+    "id": "osm_node_4201939211",
+    "name": [
+      "Турецкий Лицей г.Ташкента",
+      "Toshkent Turk Litseyi",
+      "The Turkish High School of Tashkent Campus"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.334765,
+    "lng": 69.326214
+  },
+  {
+    "id": "osm_node_4230430189",
+    "name": [
+      "ТГПУ - Иностранные языки",
+      "ТГПУ - Иностранные языки",
+      "ТГПУ - Иностранные языки"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.297571,
+    "lng": 69.250349
+  },
+  {
+    "id": "osm_node_4351398338",
+    "name": [
+      "\"Barkamol Avlod\" bolalar ijodiyot markazi",
+      "\"Barkamol Avlod\" bolalar ijodiyot markazi",
+      "\"Barkamol Avlod\" bolalar ijodiyot markazi"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.310394,
+    "lng": 69.181558
+  },
+  {
+    "id": "osm_node_4365345989",
+    "name": [
+      "Эврика",
+      "Evrika School",
+      "Evrika School"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.339037,
+    "lng": 69.286293
+  },
+  {
+    "id": "osm_node_4383568590",
+    "name": [
+      "Alfa MKO",
+      "Кингдом Эдукейшн",
+      "KINGDOM EDUCATION"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.30918,
+    "lng": 69.243633
+  },
+  {
+    "id": "osm_node_4417623691",
+    "name": [
+      "Музыкальная школа",
+      "Музыкальная школа",
+      "Музыкальная школа"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.299125,
+    "lng": 69.359893
+  },
+  {
+    "id": "osm_node_4458744192",
+    "name": [
+      "1-детская школа музыки и искусства",
+      "1-детская школа музыки и искусства",
+      "1-детская школа музыки и искусства"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.330789,
+    "lng": 69.27806
+  },
+  {
+    "id": "osm_node_4501763389",
+    "name": [
+      "Республиканский специализированный колледж для лиц с ограниченными возможностями",
+      "Respublika imkoniyati cheklangan shaxslar uchun ixtisoslashtirilgan maxsus texnikum",
+      "Respublika imkoniyati cheklangan shaxslar uchun ixtisoslashtirilgan maxsus texnikum"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.357855,
+    "lng": 69.374416
+  },
+  {
+    "id": "osm_node_4545878493",
+    "name": [
+      "Clever Future",
+      "Clever Future",
+      "Clever Future"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.368218,
+    "lng": 69.277066
+  },
+  {
+    "id": "osm_node_4568572890",
+    "name": [
+      "Академия успеха",
+      "Академия успеха",
+      "Academy of success"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.271434,
+    "lng": 69.260512
+  },
+  {
+    "id": "osm_node_4599535443",
+    "name": [
+      "Детская Школа Музыки и Исскуств №26",
+      "Детская Школа Музыки и Искусств №26",
+      "Детская Школа Музыки и Искусств №26"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.369564,
+    "lng": 69.268309
+  },
+  {
+    "id": "osm_node_4631127991",
+    "name": [
+      "Школа Футбола",
+      "Школа Футбола",
+      "Школа Футбола"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.358115,
+    "lng": 69.210744
+  },
+  {
+    "id": "osm_node_4664846389",
+    "name": [
+      "Автомотохаваскорлар Узгарыш",
+      "Автомотохаваскорлар Узгарыш",
+      "Автомотохаваскорлар Узгарыш"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.246048,
+    "lng": 69.217759
+  },
+  {
+    "id": "osm_node_4702018821",
+    "name": [
+      "Хунар Фаби",
+      "Профресурс - учебный ресурс",
+      "PROFRESURS - Oʻquv markazi"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.264282,
+    "lng": 69.223657
+  },
+  {
+    "id": "osm_node_4709304491",
+    "name": [
+      "RoboKidz education",
+      "RoboKidz education",
+      "RoboKidz education"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.290168,
+    "lng": 69.256844
+  },
+  {
+    "id": "osm_node_4725497189",
+    "name": [
+      "SMArt TENNIS school",
+      "SMArt TENNIS school",
+      "SMArt TENNIS school"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.332647,
+    "lng": 69.330009
+  },
+  {
+    "id": "osm_node_4827454123",
+    "name": [
+      "Специализированная школа с трудовым обучением для детей с особами нуждами №52",
+      "Специализированная школа трудовым обучением для детей с особами нуждами №52",
+      "Специализированная школа трудовым обучением для детей с особами нуждами №52"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.279234,
+    "lng": 69.308925
+  },
+  {
+    "id": "osm_node_4871579441",
+    "name": [
+      "Profi Education",
+      "Profi Education",
+      "Profi Education"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.320994,
+    "lng": 69.251855
+  },
+  {
+    "id": "osm_node_4883606322",
+    "name": [
+      "Школа музыки и искусств №25",
+      "Школа музыки и искусств №25",
+      "Школа музыки и искусств №25"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.358533,
+    "lng": 69.238772
+  },
+  {
+    "id": "osm_node_4983713522",
+    "name": [
+      "Познавайка",
+      "Познавайка",
+      "Познавайка"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.37804,
+    "lng": 69.295433
+  },
+  {
+    "id": "osm_node_5024313132",
+    "name": [
+      "Fast&Easy",
+      "Fast&Easy",
+      "Fast&Easy"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.326863,
+    "lng": 69.283686
+  },
+  {
+    "id": "osm_node_5024313133",
+    "name": [
+      "Academic Lyceum under the Tashkent Medical Academy",
+      "Academic Lyceum under the Tashkent Medical Academy",
+      "Academic Lyceum under the Tashkent Medical Academy"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.356436,
+    "lng": 69.173945
+  },
+  {
+    "id": "osm_node_5029228621",
+    "name": [
+      "Музыкальная школа",
+      "Musiqa maktabi",
+      "Musiqa maktabi"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.298986,
+    "lng": 69.275018
+  },
+  {
+    "id": "osm_node_5033457125",
+    "name": [
+      "НОУ Авокадо",
+      "НОУ Авокадо",
+      "НОУ Авокадо"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.293195,
+    "lng": 69.341669
+  },
+  {
+    "id": "osm_node_5063843123",
+    "name": [
+      "Focus school школа искусств",
+      "Focus school школа искусств",
+      "Focus school"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.325338,
+    "lng": 69.286324
+  },
+  {
+    "id": "osm_node_5124292621",
+    "name": [
+      "SAM'S",
+      "SAM'S",
+      "SAM'S"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.316631,
+    "lng": 69.290936
+  },
+  {
+    "id": "osm_node_5164966221",
+    "name": [
+      "Лидер",
+      "Лидер",
+      "Лидер"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.294607,
+    "lng": 69.252636
+  },
+  {
+    "id": "osm_node_5236227722",
+    "name": [
+      "\"Akbar\" Education",
+      "\"Akbar\" Education",
+      "\"Akbar\" Education"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.337959,
+    "lng": 69.204118
+  },
+  {
+    "id": "osm_node_5400913721",
+    "name": [
+      "Дамал",
+      "Дамал",
+      "Damal"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.313075,
+    "lng": 69.240663
+  },
+  {
+    "id": "osm_node_5410477729",
+    "name": [
+      "Adam Academy",
+      "Adam Academy",
+      "Adam Academy"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.307843,
+    "lng": 69.244968
+  },
+  {
+    "id": "osm_node_5472013226",
+    "name": [
+      "Your elite school for IELTS",
+      "Your elite school for IELTS",
+      "Your Elite School for IELTS"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.318002,
+    "lng": 69.296233
+  },
+  {
+    "id": "osm_node_5542757921",
+    "name": [
+      "\"Get Club\" Инновационная школа изучения иностранных языков",
+      "\"Get Club\" Инновационная школа изучения иностранных языков",
+      "\"Get Club\" Innovation language school"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.320899,
+    "lng": 69.253226
+  },
+  {
+    "id": "osm_node_5604957121",
+    "name": [
+      "Qora ko'l ziyo nur",
+      "Qora ko'l ziyo nur",
+      "Qora ko'l ziyo nur"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.323315,
+    "lng": 69.237914
+  },
+  {
+    "id": "osm_node_5749477825",
+    "name": [
+      "Dance Club",
+      "Dance Club",
+      "Dance Club"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.319775,
+    "lng": 69.298048
+  },
+  {
+    "id": "osm_node_5878352387",
+    "name": [
+      "Школа №50",
+      "Школа N 50",
+      "Школа N 50"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.298984,
+    "lng": 69.391848
+  },
+  {
+    "id": "osm_node_5913576685",
+    "name": [
+      "Турецкая начальная школа",
+      "Турецкая начальная школа",
+      "The Turkish Elementary School"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.284579,
+    "lng": 69.178817
+  },
+  {
+    "id": "osm_node_5948000685",
+    "name": [
+      "Artel Technical School",
+      "Artel Technical School",
+      "Artel Technical School"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.281304,
+    "lng": 69.202432
+  },
+  {
+    "id": "osm_node_6322902038",
+    "name": [
+      "Музыкально-художественная школа №14",
+      "Музыкально-художественная школа №14",
+      "Музыкально-художественная школа №14"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.318454,
+    "lng": 69.321719
+  },
+  {
+    "id": "osm_node_6341459385",
+    "name": [
+      "Thompson school",
+      "Thompson school",
+      "Thompson school"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.307485,
+    "lng": 69.245178
+  },
+  {
+    "id": "osm_node_6484582189",
+    "name": [
+      "Friends Language School",
+      "Friends Language School",
+      "Friends Language School"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.324238,
+    "lng": 69.244482
+  },
+  {
+    "id": "osm_node_6541814786",
+    "name": [
+      "Специальная школа №25",
+      "25 imkoniyati cheklanganlar ixtisoslashtirilgan maktabi",
+      "25 imkoniyati cheklanganlar ixtisoslashtirilgan maktabi"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.292906,
+    "lng": 69.264996
+  },
+  {
+    "id": "osm_node_6575867287",
+    "name": [
+      "Best school",
+      "Best school",
+      "Best school"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.336085,
+    "lng": 69.201286
+  },
+  {
+    "id": "osm_node_6669943280",
+    "name": [
+      "Aline education",
+      "Aline education",
+      "Aline education"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.303342,
+    "lng": 69.247529
+  },
+  {
+    "id": "osm_node_6711458386",
+    "name": [
+      "Средняя школа 72",
+      "Средняя школа 72",
+      "School #72"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.380837,
+    "lng": 69.273576
+  },
+  {
+    "id": "osm_node_6746261485",
+    "name": [
+      "ДЮСШ N 2 Яшнабадского района",
+      "ДЮСШ N 2 Яшнабадского района",
+      "ДЮСШ N 2 Яшнабадского района"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.266062,
+    "lng": 69.356232
+  },
+  {
+    "id": "osm_node_6992804485",
+    "name": [
+      "Sensus",
+      "Sensus",
+      "Sensus"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.307855,
+    "lng": 69.283484
+  },
+  {
+    "id": "osm_node_7014223986",
+    "name": [
+      "Thompson School",
+      "Thompson School",
+      "Thompson School"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.296437,
+    "lng": 69.273756
+  },
+  {
+    "id": "osm_node_7126647585",
+    "name": [
+      "IELTS ZONE",
+      "IELTS ZONE",
+      "IELTS ZONE"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.27622,
+    "lng": 69.205032
+  },
+  {
+    "id": "osm_node_7197292285",
+    "name": [
+      "Музыкалная школа 8",
+      "Музыкалная школа 8",
+      "Музыкалная школа 8"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.266112,
+    "lng": 69.169234
+  },
+  {
+    "id": "osm_node_7328021988",
+    "name": [
+      "Сити эдикейшн",
+      "Сити эдикейшн",
+      "CITY Education"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.306781,
+    "lng": 69.245965
+  },
+  {
+    "id": "osm_node_7462709515",
+    "name": [
+      "Karakul school",
+      "Karakul school",
+      "Karakul school"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.283714,
+    "lng": 69.183477
+  },
+  {
+    "id": "osm_node_7783396356",
+    "name": [
+      "Robotics Lab Школа робототехники",
+      "Robotics Lab Школа робототехники",
+      "Robotics Lab Школа робототехники"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.286911,
+    "lng": 69.347449
+  },
+  {
+    "id": "osm_node_7783396360",
+    "name": [
+      "Межевеженок. Центр детского развития",
+      "Межевеженок. Центр детского развития",
+      "Межевеженок. Центр детского развития"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.286981,
+    "lng": 69.347578
+  },
+  {
+    "id": "osm_node_7783396364",
+    "name": [
+      "Will. Уч. центр",
+      "Will. Уч. центр",
+      "Will. Уч. центр"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.287084,
+    "lng": 69.347757
+  },
+  {
+    "id": "osm_node_8105817617",
+    "name": [
+      "Grand Ta'lim",
+      "Grand Ta'lim",
+      "Grand Ta'lim"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.359714,
+    "lng": 69.205025
+  },
+  {
+    "id": "osm_node_8169387717",
+    "name": [
+      "Юниор Код школа программирования для детей",
+      "Юниор Код школа программирования для детей",
+      "Junior Code programming school for children"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.301607,
+    "lng": 69.275996
+  },
+  {
+    "id": "osm_node_8363278817",
+    "name": [
+      "49 школа",
+      "49 школа",
+      "Боходир"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.348055,
+    "lng": 69.352139
+  },
+  {
+    "id": "osm_node_8656415418",
+    "name": [
+      "320-школа",
+      "320-школа",
+      "320 school"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.339539,
+    "lng": 69.181116
+  },
+  {
+    "id": "osm_node_8656471318",
+    "name": [
+      "299-школа",
+      "299-школа",
+      "299 school"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.339583,
+    "lng": 69.179239
+  },
+  {
+    "id": "osm_node_8772421817",
+    "name": [
+      "Кингдом Эдукейшн",
+      "Кингдом Эдукейшн",
+      "KINGDOM EDUCATION"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.308126,
+    "lng": 69.245097
+  },
+  {
+    "id": "osm_node_9619874017",
+    "name": [
+      "Смарт идея",
+      "Смарт идея",
+      "Smart Idea"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.348795,
+    "lng": 69.383365
+  },
+  {
+    "id": "osm_node_10312733409",
+    "name": [
+      "Дом пионеров",
+      "Дом пионеров",
+      "Barcamol avlod"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.33504,
+    "lng": 69.35201
+  },
+  {
+    "id": "osm_node_10548551156",
+    "name": [
+      "Общеобразовательная средняя школа №159-А",
+      "159 A-sonli o`rta umumiy ta`lim maktabi",
+      "159 A-sonli o`rta umumiy ta`lim maktabi"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.340821,
+    "lng": 69.250123
+  },
+  {
+    "id": "osm_node_10593514111",
+    "name": [
+      "1-chi sonli bolalar va o`smirlar sport maktabi",
+      "1-chi sonli bolalar va o`smirlar sport maktabi",
+      "1-chi sonli bolalar va o`smirlar sport maktabi"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.34405,
+    "lng": 69.225399
+  },
+  {
+    "id": "osm_node_10593921456",
+    "name": [
+      "Средняя общеобразовательная школа №111",
+      "111-chi sonli o`rta umumiy ta`lim maktabi",
+      "Secondary school №111"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.339124,
+    "lng": 69.223217
+  },
+  {
+    "id": "osm_node_10693308304",
+    "name": [
+      "Республиканский образовательный центр при Министерстве народного образования Республики Узбекистан",
+      "O'zbekiston respublikasi xalq ta'lmi vazirligi tasarrufidagi respublika ta'lmi markazi",
+      "O'zbekiston respublikasi xalq ta'lmi vazirligi tasarrufidagi respublika ta'lmi markazi"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.297363,
+    "lng": 69.250429
+  },
+  {
+    "id": "osm_node_11290219807",
+    "name": [
+      "Evrika",
+      "Evrika",
+      "Evrika"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.328621,
+    "lng": 69.257236
+  },
+  {
+    "id": "osm_node_11313736813",
+    "name": [
+      "Вспомогательная школа №37",
+      "37-chi sonli yordamchi maktab",
+      "37-chi sonli yordamchi maktab"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.323529,
+    "lng": 69.256761
+  },
+  {
+    "id": "osm_node_11397406244",
+    "name": [
+      "Nshtein",
+      "Nshtein",
+      "Nshtein"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.316266,
+    "lng": 69.217027
+  },
+  {
+    "id": "osm_node_11468873559",
+    "name": [
+      "Wisdom Star",
+      "Wisdom Star",
+      "Wisdom Star"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.342884,
+    "lng": 69.169541
+  },
+  {
+    "id": "osm_node_12995784756",
+    "name": [
+      "Diplomat International School",
+      "Diplomat International School",
+      "Diplomat International School"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.332755,
+    "lng": 69.322438
+  },
+  {
+    "id": "osm_node_13233308915",
+    "name": [
+      "Школа №182",
+      "Школа №182",
+      "School №182"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.288603,
+    "lng": 69.213335
+  },
+  {
+    "id": "osm_node_13233308916",
+    "name": [
+      "Школа №178",
+      "Школа №178",
+      "School №178"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.287731,
+    "lng": 69.212691
+  },
+  {
+    "id": "osm_node_13343351201",
+    "name": [
+      "Бонус Эду",
+      "Бонус Эду",
+      "Bonus Education"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.306575,
+    "lng": 69.273172
+  },
+  {
+    "id": "osm_node_13515690726",
+    "name": [
+      "Детская школа «Баркамол авлод»",
+      "Barkamol avlod bolalar maktabi",
+      "Barkamol Avlod Children's School"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.293968,
+    "lng": 69.337189
+  },
+  {
+    "id": "osm_node_13795606564",
+    "name": [
+      "Jalaliddin International School",
+      "Jalaliddin International School",
+      "Jalaliddin International School"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.336324,
+    "lng": 69.217203
+  },
+  {
+    "id": "osm_node_13799873677",
+    "name": [
+      "Cool Kids",
+      "Cool Kids",
+      "Cool Kids"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.295775,
+    "lng": 69.261661
+  },
+  {
+    "id": "osm_node_13800146152",
+    "name": [
+      "PDP Maktabi",
+      "PDP Maktabi",
+      "PDP School"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.234788,
+    "lng": 69.215664
+  },
+  {
+    "id": "osm_node_13800146153",
+    "name": [
+      "PDP Academy",
+      "PDP Academy",
+      "PDP Academy"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.234064,
+    "lng": 69.216144
+  },
+  {
+    "id": "osm_node_13926346502",
+    "name": [
+      "Seven School Istirohat",
+      "Seven School Istirohat",
+      "Seven School Istirohat"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.327609,
+    "lng": 69.184745
+  },
+  {
+    "id": "osm_node_13926346503",
+    "name": [
+      "Sodiq School Istirohat",
+      "Sodiq School Istirohat",
+      "Sodiq School Istirohat"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.327581,
+    "lng": 69.185057
+  },
+  {
+    "id": "osm_node_13931902602",
+    "name": [
+      "Sodiq School",
+      "Sodiq School",
+      "Sodiq School"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.262073,
+    "lng": 69.255473
+  },
+  {
+    "id": "osm_node_14038621483",
+    "name": [
+      "Deutschsmart Internationale Schule",
+      "Deutschsmart Internationale Schule",
+      "Deutschsmart Internationale Schule"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.294616,
+    "lng": 69.326191
+  },
+  {
+    "id": "osm_node_14039589005",
+    "name": [
+      "Registan xususiy maktabi",
+      "Registan xususiy maktabi",
+      "Registan private school"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.331055,
+    "lng": 69.222922
+  },
+  {
+    "id": "osm_node_14338265802",
+    "name": [
+      "Частная школа: Virtus international school",
+      "Частная школа: Virtus international school",
+      "Частная школа: Virtus international school"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.272705,
+    "lng": 69.222425
+  },
+  {
+    "id": "osm_way_32035038",
+    "name": [
+      "Школа №17",
+      "17-maktab",
+      "17-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.318414,
+    "lng": 69.288149
+  },
+  {
+    "id": "osm_way_32722863",
+    "name": [
+      "Suzish",
+      "Suzish",
+      "Suzish"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.33616,
+    "lng": 69.24934
+  },
+  {
+    "id": "osm_way_32780975",
+    "name": [
+      "школа №137",
+      "школа №137",
+      "школа №137"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.330641,
+    "lng": 69.264415
+  },
+  {
+    "id": "osm_way_32814872",
+    "name": [
+      "Uzscinet",
+      "Uzscinet",
+      "Uzscinet"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.328237,
+    "lng": 69.291813
+  },
+  {
+    "id": "osm_way_32924133",
+    "name": [
+      "Школа №142",
+      "Школа №142 имени Ломоносова",
+      "School №142 named after Lomonosov"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.325608,
+    "lng": 69.302798
+  },
+  {
+    "id": "osm_way_44352854",
+    "name": [
+      "Школа №173",
+      "173-maktab",
+      "School №173"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.292914,
+    "lng": 69.220177
+  },
+  {
+    "id": "osm_way_44421903",
+    "name": [
+      "LangArt Educational Group",
+      "LangArt Educational Group",
+      "LangArt Educational Group"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.294707,
+    "lng": 69.220442
+  },
+  {
+    "id": "osm_way_81524091",
+    "name": [
+      "Школа №31",
+      "31",
+      "31"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.250366,
+    "lng": 69.307341
+  },
+  {
+    "id": "osm_way_81524095",
+    "name": [
+      "Школа №263",
+      "263",
+      "263"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.250356,
+    "lng": 69.308712
+  },
+  {
+    "id": "osm_way_82171728",
+    "name": [
+      "Школа №47",
+      "47-maktab",
+      "47-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.247288,
+    "lng": 69.29867
+  },
+  {
+    "id": "osm_way_82506903",
+    "name": [
+      "Школа №110",
+      "110-maktab",
+      "110 school"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.304189,
+    "lng": 69.273868
+  },
+  {
+    "id": "osm_way_84101064",
+    "name": [
+      "Детская школа музыки и исскуств №10",
+      "Детская школа музыки и исскуств №10",
+      "Детская школа музыки и исскуств №10"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.283681,
+    "lng": 69.350862
+  },
+  {
+    "id": "osm_way_84629381",
+    "name": [
+      "Школа №125",
+      "125-maktab",
+      "125-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.246772,
+    "lng": 69.305411
+  },
+  {
+    "id": "osm_way_87658671",
+    "name": [
+      "Республиканская Теннисная Школа Олимпийского Резерва",
+      "Respublika olimpiya zaxiralari tennis maktabi",
+      "Respublika olimpiya zaxiralari tennis maktabi"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.35051,
+    "lng": 69.34335
+  },
+  {
+    "id": "osm_way_87907876",
+    "name": [
+      "Школа №60",
+      "60-maktab",
+      "60-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.296182,
+    "lng": 69.278473
+  },
+  {
+    "id": "osm_way_88493005",
+    "name": [
+      "Школа №282",
+      "282-maktab",
+      "282-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.292963,
+    "lng": 69.365833
+  },
+  {
+    "id": "osm_way_88815359",
+    "name": [
+      "Школа №244",
+      "Школа №244",
+      "Школа №244"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.294544,
+    "lng": 69.34648
+  },
+  {
+    "id": "osm_way_88815398",
+    "name": [
+      "Школа №204",
+      "Школа №204",
+      "Школа №204"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.294971,
+    "lng": 69.344703
+  },
+  {
+    "id": "osm_way_89040387",
+    "name": [
+      "Школа №34",
+      "Школа №34",
+      "Школа №34"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.308741,
+    "lng": 69.235022
+  },
+  {
+    "id": "osm_way_89040456",
+    "name": [
+      "Школа №84",
+      "Школа №84",
+      "Школа №84"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.30831,
+    "lng": 69.236101
+  },
+  {
+    "id": "osm_way_91538812",
+    "name": [
+      "Школа №234",
+      "Школа №234",
+      "Школа №234"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.369355,
+    "lng": 69.20893
+  },
+  {
+    "id": "osm_way_91538833",
+    "name": [
+      "Школа №219",
+      "Школа №219",
+      "Школа №219"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.369473,
+    "lng": 69.218994
+  },
+  {
+    "id": "osm_way_91709939",
+    "name": [
+      "Общеобразовательная средняя школа №134",
+      "134-chi sonli o`rta umumiy ta`lim maktabi",
+      "Secondary school №134"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.368108,
+    "lng": 69.198374
+  },
+  {
+    "id": "osm_way_91737390",
+    "name": [
+      "Школа №294",
+      "294-maktab",
+      "294-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.281961,
+    "lng": 69.289083
+  },
+  {
+    "id": "osm_way_91896164",
+    "name": [
+      "школа №323",
+      "школа №323",
+      "школа №323"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.364505,
+    "lng": 69.232071
+  },
+  {
+    "id": "osm_way_91896165",
+    "name": [
+      "Школа №165",
+      "Школа №165",
+      "Школа №165"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.363986,
+    "lng": 69.23121
+  },
+  {
+    "id": "osm_way_94402975",
+    "name": [
+      "Школа №225",
+      "Школа №225",
+      "Школа №225"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.3313,
+    "lng": 69.327805
+  },
+  {
+    "id": "osm_way_95810357",
+    "name": [
+      "Школа №67",
+      "67-maktab",
+      "67-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.274795,
+    "lng": 69.345577
+  },
+  {
+    "id": "osm_way_95810361",
+    "name": [
+      "Школа №227",
+      "227-maktab",
+      "227-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.275827,
+    "lng": 69.355054
+  },
+  {
+    "id": "osm_way_98666999",
+    "name": [
+      "Ташкентская Международная школа",
+      "Tashkent International School",
+      "Tashkent International School"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.270371,
+    "lng": 69.294473
+  },
+  {
+    "id": "osm_way_98672286",
+    "name": [
+      "Школа №158",
+      "158-maktab",
+      "158-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.274603,
+    "lng": 69.297935
+  },
+  {
+    "id": "osm_way_102137316",
+    "name": [
+      "Школа №302",
+      "Школа №302",
+      "Школа №302"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.363707,
+    "lng": 69.278858
+  },
+  {
+    "id": "osm_way_103024579",
+    "name": [
+      "Школа 161",
+      "161-maktab",
+      "161-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.301215,
+    "lng": 69.309495
+  },
+  {
+    "id": "osm_way_103133043",
+    "name": [
+      "Школа №61",
+      "61-maktab",
+      "61-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.286378,
+    "lng": 69.355286
+  },
+  {
+    "id": "osm_way_103133044",
+    "name": [
+      "Школа №255",
+      "255-maktab",
+      "255-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.291646,
+    "lng": 69.36342
+  },
+  {
+    "id": "osm_way_103252457",
+    "name": [
+      "Школа №262",
+      "Школа №262",
+      "Школа №262"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.332863,
+    "lng": 69.168547
+  },
+  {
+    "id": "osm_way_103253147",
+    "name": [
+      "Школа №299",
+      "Школа №299",
+      "Школа №299"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.339649,
+    "lng": 69.180988
+  },
+  {
+    "id": "osm_way_103253159",
+    "name": [
+      "Школа №276",
+      "Школа №276",
+      "Школа №276"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.338149,
+    "lng": 69.170569
+  },
+  {
+    "id": "osm_way_103253164",
+    "name": [
+      "Школа №320",
+      "Школа №320",
+      "Школа №320"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.33979,
+    "lng": 69.178991
+  },
+  {
+    "id": "osm_way_103256244",
+    "name": [
+      "Школа №307",
+      "Школа №307",
+      "Школа №307"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.310556,
+    "lng": 69.32376
+  },
+  {
+    "id": "osm_way_103262063",
+    "name": [
+      "Школа №295",
+      "295 maktab",
+      "295 maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.265455,
+    "lng": 69.149744
+  },
+  {
+    "id": "osm_way_103268264",
+    "name": [
+      "Школа №296",
+      "296-maktab",
+      "296-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.26694,
+    "lng": 69.155261
+  },
+  {
+    "id": "osm_way_103268270",
+    "name": [
+      "Школа №126",
+      "126-maktab",
+      "126-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.26046,
+    "lng": 69.153562
+  },
+  {
+    "id": "osm_way_103268468",
+    "name": [
+      "Школа №287",
+      "Школа №287",
+      "Школа №287"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.277556,
+    "lng": 69.166647
+  },
+  {
+    "id": "osm_way_103531589",
+    "name": [
+      "Al-Beruniy International School",
+      "Al-Beruniy International School",
+      "Al-Beruniy International School"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.318784,
+    "lng": 69.22963
+  },
+  {
+    "id": "osm_way_103648249",
+    "name": [
+      "Школа №265",
+      "265-maktab",
+      "265-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.37961,
+    "lng": 69.284705
+  },
+  {
+    "id": "osm_way_104105895",
+    "name": [
+      "Школа №120",
+      "Школа №120",
+      "Школа №120"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.347825,
+    "lng": 69.387801
+  },
+  {
+    "id": "osm_way_104105896",
+    "name": [
+      "Школа №256",
+      "Школа №256",
+      "Школа №256"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.347563,
+    "lng": 69.38498
+  },
+  {
+    "id": "osm_way_104229582",
+    "name": [
+      "Школа №157",
+      "157 maktab",
+      "157 maktab"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.305502,
+    "lng": 69.211607
+  },
+  {
+    "id": "osm_way_104229600",
+    "name": [
+      "Школа №254",
+      "254-maktab",
+      "254-maktab"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.302842,
+    "lng": 69.216526
+  },
+  {
+    "id": "osm_way_104488318",
+    "name": [
+      "Школа №180",
+      "180 maktab",
+      "180 maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.303245,
+    "lng": 69.206947
+  },
+  {
+    "id": "osm_way_106438302",
+    "name": [
+      "Школа №172",
+      "Школа №172",
+      "Школа №172"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.261987,
+    "lng": 69.226094
+  },
+  {
+    "id": "osm_way_106872116",
+    "name": [
+      "Школа №83",
+      "83-maktab",
+      "83-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.282306,
+    "lng": 69.275484
+  },
+  {
+    "id": "osm_way_106873135",
+    "name": [
+      "Школа №138",
+      "138-maktab",
+      "School №138"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.276317,
+    "lng": 69.218318
+  },
+  {
+    "id": "osm_way_107473961",
+    "name": [
+      "Школа №71",
+      "71-maktab",
+      "71-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.323211,
+    "lng": 69.317883
+  },
+  {
+    "id": "osm_way_107531513",
+    "name": [
+      "Общеобразовательная средняя школа №128",
+      "128-chi sonli o`rta umumiy ta`lim maktabi",
+      "Secondary general education school number 128"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.299812,
+    "lng": 69.2285
+  },
+  {
+    "id": "osm_way_108331886",
+    "name": [
+      "Школа №216",
+      "216-maktab",
+      "216-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.25966,
+    "lng": 69.321288
+  },
+  {
+    "id": "osm_way_108435300",
+    "name": [
+      "Школа №226",
+      "226-maktab",
+      "226-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.286035,
+    "lng": 69.342228
+  },
+  {
+    "id": "osm_way_108435302",
+    "name": [
+      "Школа-интернат №103",
+      "103-maktab-internat",
+      "103-maktab-internat"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.284867,
+    "lng": 69.340295
+  },
+  {
+    "id": "osm_way_108589676",
+    "name": [
+      "Гимназия при УМЭД",
+      "Гимназия при УМЭД",
+      "Гимназия при УМЭД"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.333143,
+    "lng": 69.303941
+  },
+  {
+    "id": "osm_way_109394472",
+    "name": [
+      "Школа №2",
+      "2 maktab",
+      "2 maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.220961,
+    "lng": 69.333154
+  },
+  {
+    "id": "osm_way_109617892",
+    "name": [
+      "Школа №151",
+      "151-maktab",
+      "151-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.28121,
+    "lng": 69.347184
+  },
+  {
+    "id": "osm_way_110245197",
+    "name": [
+      "Школа №159",
+      "Школа №159",
+      "Школа №159"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.346545,
+    "lng": 69.245227
+  },
+  {
+    "id": "osm_way_110772069",
+    "name": [
+      "Военная школа №153",
+      "Военная школа №153",
+      "Военная школа №153"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.292477,
+    "lng": 69.329898
+  },
+  {
+    "id": "osm_way_110847050",
+    "name": [
+      "Школа №166",
+      "Школа №166",
+      "Школа №166"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.294302,
+    "lng": 69.342437
+  },
+  {
+    "id": "osm_way_110852584",
+    "name": [
+      "Музыкальная школа",
+      "Музыкальная школа",
+      "Музыкальная школа"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.280525,
+    "lng": 69.187348
+  },
+  {
+    "id": "osm_way_110862338",
+    "name": [
+      "Школа №164",
+      "164-maktab",
+      "School №164"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.27435,
+    "lng": 69.199498
+  },
+  {
+    "id": "osm_way_115084462",
+    "name": [
+      "Школа №74",
+      "Школа №74",
+      "School №174"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.279211,
+    "lng": 69.189928
+  },
+  {
+    "id": "osm_way_115955556",
+    "name": [
+      "Школа №192",
+      "192-maktab",
+      "192-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.326511,
+    "lng": 69.199045
+  },
+  {
+    "id": "osm_way_118459412",
+    "name": [
+      "Школа №200",
+      "Школа №200",
+      "Школа №200"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.264181,
+    "lng": 69.181777
+  },
+  {
+    "id": "osm_way_123067097",
+    "name": [
+      "Школа №209",
+      "Школа №209",
+      "School №209"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.337673,
+    "lng": 69.373665
+  },
+  {
+    "id": "osm_way_123067106",
+    "name": [
+      "Школа №308",
+      "Школа №308",
+      "School №308"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.33842,
+    "lng": 69.374218
+  },
+  {
+    "id": "osm_way_124176134",
+    "name": [
+      "Школа №210 им. Ушинского",
+      "Школа №210 им. Ушинского",
+      "Школа №210 им. Ушинского"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.358921,
+    "lng": 69.392789
+  },
+  {
+    "id": "osm_way_124180874",
+    "name": [
+      "Детская школа музыки и искусств №20",
+      "Детская школа музыки и искусств №20",
+      "Детская школа музыки и искусств №20"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.348067,
+    "lng": 69.386028
+  },
+  {
+    "id": "osm_way_132726111",
+    "name": [
+      "Школа №91",
+      "91-maktab",
+      "91-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.298792,
+    "lng": 69.257805
+  },
+  {
+    "id": "osm_way_132726112",
+    "name": [
+      "Школа №22",
+      "22 maktab",
+      "22 maktab"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.335457,
+    "lng": 69.247471
+  },
+  {
+    "id": "osm_way_132726117",
+    "name": [
+      "Школа №146",
+      "146 maktab",
+      "146 maktab"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.336939,
+    "lng": 69.248975
+  },
+  {
+    "id": "osm_way_132734248",
+    "name": [
+      "Школа №215",
+      "215-maktab",
+      "215-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.245392,
+    "lng": 69.331418
+  },
+  {
+    "id": "osm_way_132741887",
+    "name": [
+      "Школа №163",
+      "Школа №163",
+      "School №163"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.278498,
+    "lng": 69.222668
+  },
+  {
+    "id": "osm_way_133036633",
+    "name": [
+      "Британская Школа",
+      "The British School of Tashkent - Kalandar campus",
+      "The British School of Tashkent - Kalandar campus"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.333767,
+    "lng": 69.327362
+  },
+  {
+    "id": "osm_way_142232049",
+    "name": [
+      "Школа интернатдля слабослышащих №102",
+      "Школа-интернат для слабослышащих 102",
+      "Школа-интернат для слабослышащих 102"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.363906,
+    "lng": 69.192866
+  },
+  {
+    "id": "osm_way_147038001",
+    "name": [
+      "Школа №49",
+      "49-maktab",
+      "49-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.347967,
+    "lng": 69.351944
+  },
+  {
+    "id": "osm_way_149389062",
+    "name": [
+      "Школа №326",
+      "326-maktab",
+      "326-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.355621,
+    "lng": 69.214949
+  },
+  {
+    "id": "osm_way_149700609",
+    "name": [
+      "Школа №48",
+      "48-maktab",
+      "48-maktab"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.273959,
+    "lng": 69.263407
+  },
+  {
+    "id": "osm_way_151681144",
+    "name": [
+      "Школа №207",
+      "Школа №207",
+      "Школа №207"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.346339,
+    "lng": 69.366063
+  },
+  {
+    "id": "osm_way_151988427",
+    "name": [
+      "Музыкальная Школа",
+      "Музыкальная Школа",
+      "School of Music"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.333266,
+    "lng": 69.324937
+  },
+  {
+    "id": "osm_way_152771959",
+    "name": [
+      "Школа №77",
+      "77-maktab",
+      "77-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.284243,
+    "lng": 69.357177
+  },
+  {
+    "id": "osm_way_158712327",
+    "name": [
+      "Школа №267",
+      "267-maktab",
+      "267-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.24714,
+    "lng": 69.224563
+  },
+  {
+    "id": "osm_way_160319699",
+    "name": [
+      "Школа №285",
+      "Школа №285",
+      "Школа №285"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.198146,
+    "lng": 69.209677
+  },
+  {
+    "id": "osm_way_164850803",
+    "name": [
+      "Школа №170",
+      "Школа №170",
+      "Школа №170"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.268955,
+    "lng": 69.318202
+  },
+  {
+    "id": "osm_way_164886454",
+    "name": [
+      "Школа №194 им.\"Ленинграда\"",
+      "194-maktab",
+      "194-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.282255,
+    "lng": 69.166542
+  },
+  {
+    "id": "osm_way_165561738",
+    "name": [
+      "школа №206",
+      "206-maktab",
+      "206-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.252972,
+    "lng": 69.340505
+  },
+  {
+    "id": "osm_way_165561741",
+    "name": [
+      "Школа №212",
+      "212-maktab",
+      "212-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.253606,
+    "lng": 69.347193
+  },
+  {
+    "id": "osm_way_165575333",
+    "name": [
+      "Школа №264",
+      "Школа №264",
+      "Школа №264"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.201153,
+    "lng": 69.250348
+  },
+  {
+    "id": "osm_way_166464580",
+    "name": [
+      "Школа №13",
+      "Zangiota tumani 13-maktab",
+      "Zangiota tumani 13-maktab"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.247299,
+    "lng": 69.155956
+  },
+  {
+    "id": "osm_way_168232172",
+    "name": [
+      "Школа №154",
+      "Школа №154",
+      "Школа №154"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.268784,
+    "lng": 69.301311
+  },
+  {
+    "id": "osm_way_171504792",
+    "name": [
+      "Школа-интернат №4",
+      "4 maktab-internat",
+      "4 maktab-internat"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.259234,
+    "lng": 69.200818
+  },
+  {
+    "id": "osm_way_171505200",
+    "name": [
+      "Школа №217",
+      "217-maktab",
+      "217-maktab"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.268012,
+    "lng": 69.174909
+  },
+  {
+    "id": "osm_way_171980239",
+    "name": [
+      "школа №32",
+      "32-maktab",
+      "32-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.235285,
+    "lng": 69.1909
+  },
+  {
+    "id": "osm_way_171990932",
+    "name": [
+      "Школа 317",
+      "317-maktab",
+      "317-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.218892,
+    "lng": 69.216145
+  },
+  {
+    "id": "osm_way_172117435",
+    "name": [
+      "Школа №203",
+      "203-maktab",
+      "203-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.270819,
+    "lng": 69.158485
+  },
+  {
+    "id": "osm_way_172152974",
+    "name": [
+      "Школа №81",
+      "81-maktab",
+      "81-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.30684,
+    "lng": 69.189154
+  },
+  {
+    "id": "osm_way_173119554",
+    "name": [
+      "maktab",
+      "maktab",
+      "maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.302372,
+    "lng": 69.184697
+  },
+  {
+    "id": "osm_way_173225186",
+    "name": [
+      "Школа №58",
+      "58-maktab",
+      "58-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.354963,
+    "lng": 69.302573
+  },
+  {
+    "id": "osm_way_173225585",
+    "name": [
+      "Школа №117",
+      "117-maktab",
+      "117-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.352031,
+    "lng": 69.298485
+  },
+  {
+    "id": "osm_way_175194267",
+    "name": [
+      "maktab",
+      "maktab",
+      "maktab"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.308498,
+    "lng": 69.23549
+  },
+  {
+    "id": "osm_way_175301755",
+    "name": [
+      "Школа №41",
+      "Школа №41",
+      "Школа №41"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.326115,
+    "lng": 69.225987
+  },
+  {
+    "id": "osm_way_175835728",
+    "name": [
+      "Школа №26",
+      "26-maktab",
+      "26-maktab"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.269607,
+    "lng": 69.234709
+  },
+  {
+    "id": "osm_way_176276357",
+    "name": [
+      "Школа №275",
+      "maktabi №275",
+      "school №275"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.318889,
+    "lng": 69.35533
+  },
+  {
+    "id": "osm_way_176278013",
+    "name": [
+      "Школа №7",
+      "Школа №7",
+      "Школа №7"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.21275,
+    "lng": 69.233254
+  },
+  {
+    "id": "osm_way_176279146",
+    "name": [
+      "Школа №104",
+      "Школа №104",
+      "Школа №104"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.215986,
+    "lng": 69.240919
+  },
+  {
+    "id": "osm_way_178607726",
+    "name": [
+      "Oxbridge International School",
+      "Oxbridge International School",
+      "Oxbridge International School"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.256394,
+    "lng": 69.329181
+  },
+  {
+    "id": "osm_way_179562308",
+    "name": [
+      "Школа №231",
+      "Школа №231",
+      "Школа №231"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.277246,
+    "lng": 69.312799
+  },
+  {
+    "id": "osm_way_179596231",
+    "name": [
+      "Школа №18",
+      "Школа №18",
+      "Munisipal School 18"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.317419,
+    "lng": 69.29814
+  },
+  {
+    "id": "osm_way_180524828",
+    "name": [
+      "Школа №27",
+      "Школа №27",
+      "Школа №27"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.340234,
+    "lng": 69.334554
+  },
+  {
+    "id": "osm_way_180527295",
+    "name": [
+      "Школа №241",
+      "Школа №241",
+      "Школа №241"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.32691,
+    "lng": 69.345234
+  },
+  {
+    "id": "osm_way_180655721",
+    "name": [
+      "Школа №46",
+      "Школа №46",
+      "Школа №46"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.33574,
+    "lng": 69.218314
+  },
+  {
+    "id": "osm_way_180954707",
+    "name": [
+      "Школа №118",
+      "118-maktab",
+      "118-maktab"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.288036,
+    "lng": 69.260044
+  },
+  {
+    "id": "osm_way_182260896",
+    "name": [
+      "Школа №133",
+      "133-maktab",
+      "133-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.354185,
+    "lng": 69.237862
+  },
+  {
+    "id": "osm_way_183315723",
+    "name": [
+      "Школа №271",
+      "271-maktab",
+      "271-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.376102,
+    "lng": 69.286969
+  },
+  {
+    "id": "osm_way_183817023",
+    "name": [
+      "Школа № 8",
+      "8-maktab",
+      "8-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.207237,
+    "lng": 69.216548
+  },
+  {
+    "id": "osm_way_186030881",
+    "name": [
+      "Школа №232",
+      "232 maktab",
+      "232 maktab"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.259685,
+    "lng": 69.211631
+  },
+  {
+    "id": "osm_way_187657585",
+    "name": [
+      "Школа №169",
+      "Школа №169",
+      "Школа №169"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.341746,
+    "lng": 69.200586
+  },
+  {
+    "id": "osm_way_188564891",
+    "name": [
+      "Бектимирская спортивная школа  №1",
+      "Bektemir 1- son Sport maktabi",
+      "Bektemir School of Sport №1"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.257652,
+    "lng": 69.376053
+  },
+  {
+    "id": "osm_way_189823313",
+    "name": [
+      "Школа №184",
+      "184-maktab",
+      "School №184"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.285576,
+    "lng": 69.199985
+  },
+  {
+    "id": "osm_way_189907212",
+    "name": [
+      "ДЮСШ-16",
+      "ДЮСШ-16",
+      "ДЮСШ-16"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.200265,
+    "lng": 69.228526
+  },
+  {
+    "id": "osm_way_190375439",
+    "name": [
+      "Школа №211",
+      "Школа №211",
+      "Школа №211"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.35466,
+    "lng": 69.388178
+  },
+  {
+    "id": "osm_way_190379515",
+    "name": [
+      "Школа № 222",
+      "222 Maktab",
+      "222 Maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.323768,
+    "lng": 69.353482
+  },
+  {
+    "id": "osm_way_191370578",
+    "name": [
+      "Школа №44",
+      "44-maktab",
+      "School №44"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.286274,
+    "lng": 69.17885
+  },
+  {
+    "id": "osm_way_193265313",
+    "name": [
+      "Школа №38",
+      "Zangiota tumani 38-maktab",
+      "Zangiota tumani 38-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.204113,
+    "lng": 69.139034
+  },
+  {
+    "id": "osm_way_201954409",
+    "name": [
+      "Школа №181",
+      "181-maktab",
+      "School №181"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.282807,
+    "lng": 69.19677
+  },
+  {
+    "id": "osm_way_202284555",
+    "name": [
+      "Школа №80",
+      "80-maktab",
+      "80-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.324594,
+    "lng": 69.279134
+  },
+  {
+    "id": "osm_way_202404856",
+    "name": [
+      "Школа №71А",
+      "Школа №71А",
+      "Школа №71А"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.317841,
+    "lng": 69.32208
+  },
+  {
+    "id": "osm_way_208900727",
+    "name": [
+      "Zangiota tumani 40-maktab",
+      "Zangiota tumani 40-maktab",
+      "Zangiota tumani 40-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.226779,
+    "lng": 69.124857
+  },
+  {
+    "id": "osm_way_208900728",
+    "name": [
+      "Школа №44",
+      "Zangiota tumani 44-maktab",
+      "Zangiota tumani 44-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.190075,
+    "lng": 69.135312
+  },
+  {
+    "id": "osm_way_217768379",
+    "name": [
+      "Школа №274",
+      "Школа №274",
+      "Школа №274"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.366649,
+    "lng": 69.323848
+  },
+  {
+    "id": "osm_way_219010422",
+    "name": [
+      "Школа №236",
+      "236-maktab",
+      "236-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.322142,
+    "lng": 69.162427
+  },
+  {
+    "id": "osm_way_220229251",
+    "name": [
+      "Школа №322",
+      "322-maktab",
+      "322-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.227112,
+    "lng": 69.210763
+  },
+  {
+    "id": "osm_way_220476928",
+    "name": [
+      "Школа №277",
+      "277-maktab",
+      "277-maktab"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.247556,
+    "lng": 69.287854
+  },
+  {
+    "id": "osm_way_229128165",
+    "name": [
+      "Школа №57",
+      "57-maktab",
+      "57-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.27812,
+    "lng": 69.287422
+  },
+  {
+    "id": "osm_way_229243194",
+    "name": [
+      "Школа №218",
+      "218-maktab",
+      "218-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.247077,
+    "lng": 69.314258
+  },
+  {
+    "id": "osm_way_232650339",
+    "name": [
+      "Школа №112",
+      "112",
+      "112"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.32052,
+    "lng": 69.347129
+  },
+  {
+    "id": "osm_way_237073831",
+    "name": [
+      "Школа №220",
+      "220-maktab",
+      "220-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.365,
+    "lng": 69.275988
+  },
+  {
+    "id": "osm_way_240502362",
+    "name": [
+      "Школа №186",
+      "Школа №186",
+      "Школа №186"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.313482,
+    "lng": 69.203181
+  },
+  {
+    "id": "osm_way_240958279",
+    "name": [
+      "Школа №324",
+      "Школа №324",
+      "School #324"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.317888,
+    "lng": 69.234359
+  },
+  {
+    "id": "osm_way_244282398",
+    "name": [
+      "Общеобразовательная школа № 88",
+      "Общеобразовательная школа № 88",
+      "Общеобразовательная школа № 88"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.357208,
+    "lng": 69.326625
+  },
+  {
+    "id": "osm_way_244282399",
+    "name": [
+      "Школа №239",
+      "239",
+      "239"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.350707,
+    "lng": 69.316915
+  },
+  {
+    "id": "osm_way_256808706",
+    "name": [
+      "Школа №240",
+      "240-maktab",
+      "240-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.369912,
+    "lng": 69.28958
+  },
+  {
+    "id": "osm_way_260274422",
+    "name": [
+      "Школа №327",
+      "327-maktab",
+      "327-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.377819,
+    "lng": 69.262275
+  },
+  {
+    "id": "osm_way_265602190",
+    "name": [
+      "Школа №188",
+      "188 maktab",
+      "188 maktab"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.264028,
+    "lng": 69.211772
+  },
+  {
+    "id": "osm_way_272749638",
+    "name": [
+      "Школа №187",
+      "Школа №187",
+      "Школа №187"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.349295,
+    "lng": 69.342866
+  },
+  {
+    "id": "osm_way_272981553",
+    "name": [
+      "Школа №190",
+      "190-maktab",
+      "190-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.35107,
+    "lng": 69.345106
+  },
+  {
+    "id": "osm_way_303743326",
+    "name": [
+      "Школа №127",
+      "школа №127",
+      "школа №127"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.268617,
+    "lng": 69.250184
+  },
+  {
+    "id": "osm_way_304768344",
+    "name": [
+      "Школа №29",
+      "29-maktab",
+      "29-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.238588,
+    "lng": 69.255319
+  },
+  {
+    "id": "osm_way_308020720",
+    "name": [
+      "Школа №214",
+      "214",
+      "214"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.25701,
+    "lng": 69.318037
+  },
+  {
+    "id": "osm_way_318216607",
+    "name": [
+      "Школа №266",
+      "266-maktab",
+      "266-maktab"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.247313,
+    "lng": 69.291333
+  },
+  {
+    "id": "osm_way_322633832",
+    "name": [
+      "Школа №298",
+      "298-chi sonli o`rta umumiy ta`lim maktabi",
+      "Secondary general education school number 298"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.332846,
+    "lng": 69.223537
+  },
+  {
+    "id": "osm_way_327403377",
+    "name": [
+      "Школа №149",
+      "149-maktab",
+      "149-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.282982,
+    "lng": 69.344567
+  },
+  {
+    "id": "osm_way_331473262",
+    "name": [
+      "Школа №152",
+      "152-maktab",
+      "152-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.299027,
+    "lng": 69.358642
+  },
+  {
+    "id": "osm_way_334971337",
+    "name": [
+      "Школа №147",
+      "147-maktab",
+      "147-maktab"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.273739,
+    "lng": 69.275537
+  },
+  {
+    "id": "osm_way_334986140",
+    "name": [
+      "Школа №16",
+      "Школа №16",
+      "Школа №16"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.372565,
+    "lng": 69.238365
+  },
+  {
+    "id": "osm_way_334989139",
+    "name": [
+      "Школа №12",
+      "12-maktab",
+      "12-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.369599,
+    "lng": 69.299567
+  },
+  {
+    "id": "osm_way_334989142",
+    "name": [
+      "Школа №235",
+      "235-maktab",
+      "235-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.370535,
+    "lng": 69.283293
+  },
+  {
+    "id": "osm_way_334989143",
+    "name": [
+      "Школа №246",
+      "246-Maktab",
+      "246-Maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.367015,
+    "lng": 69.297919
+  },
+  {
+    "id": "osm_way_334989144",
+    "name": [
+      "Школа №258",
+      "258-maktab",
+      "258-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.374871,
+    "lng": 69.314952
+  },
+  {
+    "id": "osm_way_334989145",
+    "name": [
+      "Школа №260",
+      "260-maktab",
+      "260-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.372693,
+    "lng": 69.28073
+  },
+  {
+    "id": "osm_way_335521003",
+    "name": [
+      "Школа №257",
+      "257-maktab",
+      "257-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.375692,
+    "lng": 69.316759
+  },
+  {
+    "id": "osm_way_335525843",
+    "name": [
+      "Школа №122",
+      "122-maktab",
+      "122-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.365539,
+    "lng": 69.311159
+  },
+  {
+    "id": "osm_way_335525844",
+    "name": [
+      "Школа №288",
+      "288-maktab",
+      "288-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.368904,
+    "lng": 69.318957
+  },
+  {
+    "id": "osm_way_335525848",
+    "name": [
+      "Школа №15",
+      "15-maktab",
+      "15-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.368235,
+    "lng": 69.201317
+  },
+  {
+    "id": "osm_way_335529491",
+    "name": [
+      "Школа №305",
+      "Школа №305",
+      "Школа №305"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.217503,
+    "lng": 69.26462
+  },
+  {
+    "id": "osm_way_335699120",
+    "name": [
+      "Школа №245",
+      "Школа №245",
+      "Школа №245"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.31069,
+    "lng": 69.180975
+  },
+  {
+    "id": "osm_way_335699711",
+    "name": [
+      "Школа №116",
+      "116-maktab",
+      "116-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.31452,
+    "lng": 69.164008
+  },
+  {
+    "id": "osm_way_335699712",
+    "name": [
+      "Школа №129",
+      "Школа №129",
+      "Школа №129"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.308248,
+    "lng": 69.169008
+  },
+  {
+    "id": "osm_way_336037467",
+    "name": [
+      "Школа № 283",
+      "Школа № 283",
+      "School №283"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.2801,
+    "lng": 69.188309
+  },
+  {
+    "id": "osm_way_337744999",
+    "name": [
+      "Школа №247",
+      "247-maktab",
+      "247-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.378113,
+    "lng": 69.302196
+  },
+  {
+    "id": "osm_way_337745000",
+    "name": [
+      "Школа №86",
+      "86-maktab",
+      "86-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.369976,
+    "lng": 69.268275
+  },
+  {
+    "id": "osm_way_337745012",
+    "name": [
+      "Школа №250",
+      "250-maktab",
+      "250-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.370328,
+    "lng": 69.306117
+  },
+  {
+    "id": "osm_way_338446089",
+    "name": [
+      "Школа №273",
+      "273-maktab",
+      "273-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.379351,
+    "lng": 69.303717
+  },
+  {
+    "id": "osm_way_340857232",
+    "name": [
+      "Школа №87",
+      "Школа №87",
+      "Школа №87"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.358874,
+    "lng": 69.283467
+  },
+  {
+    "id": "osm_way_341114520",
+    "name": [
+      "Школа №78",
+      "78-maktab",
+      "78-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.2829,
+    "lng": 69.17323
+  },
+  {
+    "id": "osm_way_341114521",
+    "name": [
+      "Специальная школа №199",
+      "199-maktab",
+      "199-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.281023,
+    "lng": 69.174831
+  },
+  {
+    "id": "osm_way_341698682",
+    "name": [
+      "Школа № 121",
+      "Школа № 121",
+      "Школа № 121"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.331406,
+    "lng": 69.372282
+  },
+  {
+    "id": "osm_way_341698683",
+    "name": [
+      "Школа №248",
+      "Школа №248",
+      "Школа №248"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.354373,
+    "lng": 69.382198
+  },
+  {
+    "id": "osm_way_344448723",
+    "name": [
+      "Школа №35",
+      "Школа №35",
+      "Школа №35"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.362964,
+    "lng": 69.389184
+  },
+  {
+    "id": "osm_way_353755974",
+    "name": [
+      "Школа №167",
+      "167-maktab",
+      "167-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.309022,
+    "lng": 69.198863
+  },
+  {
+    "id": "osm_way_365487750",
+    "name": [
+      "Школа №90",
+      "90-maktab",
+      "Secondary school №90"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.310077,
+    "lng": 69.245606
+  },
+  {
+    "id": "osm_way_368241434",
+    "name": [
+      "Школа №21",
+      "21-maktab",
+      "21-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.368371,
+    "lng": 69.265717
+  },
+  {
+    "id": "osm_way_369783750",
+    "name": [
+      "Музыкалная школа №1",
+      "№1 musiqa maktabi",
+      "№1 musiqa maktabi"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.266145,
+    "lng": 69.169361
+  },
+  {
+    "id": "osm_way_371484176",
+    "name": [
+      "Школа №259",
+      "259-maktab",
+      "259-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.377525,
+    "lng": 69.277315
+  },
+  {
+    "id": "osm_way_373407522",
+    "name": [
+      "Школа №195",
+      "195-maktab",
+      "School №195"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.274187,
+    "lng": 69.198037
+  },
+  {
+    "id": "osm_way_376341685",
+    "name": [
+      "Детский дом № 22 им. Хлебушкиной",
+      "22-sonli Xlebushkina nomli bolalar uyi",
+      "Orphanage named Khlebushkina No. 22"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.29929,
+    "lng": 69.229207
+  },
+  {
+    "id": "osm_way_378250075",
+    "name": [
+      "Школа №79",
+      "Школа №79",
+      "School №79"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.295468,
+    "lng": 69.212237
+  },
+  {
+    "id": "osm_way_384276372",
+    "name": [
+      "Школа № 198",
+      "198-maktab",
+      "198-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.271542,
+    "lng": 69.349616
+  },
+  {
+    "id": "osm_way_384276373",
+    "name": [
+      "Школа № 230",
+      "230-maktab",
+      "230-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.266195,
+    "lng": 69.355372
+  },
+  {
+    "id": "osm_way_384282711",
+    "name": [
+      "Школа №290",
+      "290",
+      "290"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.234307,
+    "lng": 69.35101
+  },
+  {
+    "id": "osm_way_384282714",
+    "name": [
+      "Школа №289",
+      "289",
+      "289"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.233735,
+    "lng": 69.339076
+  },
+  {
+    "id": "osm_way_387466294",
+    "name": [
+      "Школа №45",
+      "Школа №45",
+      "Школа №45"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.313452,
+    "lng": 69.232578
+  },
+  {
+    "id": "osm_way_392032286",
+    "name": [
+      "Школа №28",
+      "28 мактаб",
+      "28 мактаб"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.344558,
+    "lng": 69.241054
+  },
+  {
+    "id": "osm_way_393306641",
+    "name": [
+      "Государственная специализированная школа профильного трудового обучения при Министерстве Народного Образования",
+      "Государственная специализированная школа профильного трудового обучения при Министерстве Народного Образования",
+      "Государственная специализированная школа профильного трудового обучения при Министерстве Народного Образования"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.348188,
+    "lng": 69.340824
+  },
+  {
+    "id": "osm_way_395495453",
+    "name": [
+      "Школа №123",
+      "123-maktab",
+      "123-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.304179,
+    "lng": 69.157428
+  },
+  {
+    "id": "osm_way_395495454",
+    "name": [
+      "школа №193",
+      "193-maktab",
+      "193-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.298325,
+    "lng": 69.167793
+  },
+  {
+    "id": "osm_way_395495455",
+    "name": [
+      "школа №197",
+      "школа №197",
+      "школа №197"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.298546,
+    "lng": 69.159021
+  },
+  {
+    "id": "osm_way_395529996",
+    "name": [
+      "школа №75",
+      "75-martab",
+      "75-martab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.321096,
+    "lng": 69.174065
+  },
+  {
+    "id": "osm_way_395729322",
+    "name": [
+      "Школа №62",
+      "62-maktab",
+      "62-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.293448,
+    "lng": 69.190505
+  },
+  {
+    "id": "osm_way_395943845",
+    "name": [
+      "Школа №229",
+      "229-maktab",
+      "229-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.289255,
+    "lng": 69.178861
+  },
+  {
+    "id": "osm_way_399593858",
+    "name": [
+      "Школа №224",
+      "224-maktab",
+      "School №224"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.344285,
+    "lng": 69.222997
+  },
+  {
+    "id": "osm_way_399829026",
+    "name": [
+      "Школа №228",
+      "Школа №228",
+      "Школа №228"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.295734,
+    "lng": 69.18165
+  },
+  {
+    "id": "osm_way_403443063",
+    "name": [
+      "Школа №268",
+      "268-maktab",
+      "268-maktab"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.247306,
+    "lng": 69.285234
+  },
+  {
+    "id": "osm_way_404347375",
+    "name": [
+      "Школа №101",
+      "101-maktab",
+      "101-maktab"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.268397,
+    "lng": 69.185208
+  },
+  {
+    "id": "osm_way_404347377",
+    "name": [
+      "Школа №131",
+      "131 maktab",
+      "131-maktab"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.266582,
+    "lng": 69.205392
+  },
+  {
+    "id": "osm_way_405409818",
+    "name": [
+      "Школа №312",
+      "312-maktab",
+      "312-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.291551,
+    "lng": 69.144575
+  },
+  {
+    "id": "osm_way_406129664",
+    "name": [
+      "Школа №315",
+      "Школа №315",
+      "Школа №315"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.384427,
+    "lng": 69.220036
+  },
+  {
+    "id": "osm_way_408823198",
+    "name": [
+      "школа №106",
+      "106-maktab",
+      "106-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.325098,
+    "lng": 69.187667
+  },
+  {
+    "id": "osm_way_409253975",
+    "name": [
+      "Школа №103 им. А. П. Чехова",
+      "Школа №103 им. А. П. Чехова",
+      "School №103 named after. A. P. Chekhov"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.28272,
+    "lng": 69.226763
+  },
+  {
+    "id": "osm_way_409967180",
+    "name": [
+      "Школа №261",
+      "Школа №261",
+      "Школа №261"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.352677,
+    "lng": 69.185192
+  },
+  {
+    "id": "osm_way_410227880",
+    "name": [
+      "Школа №20",
+      "20-chi sonli o`rta umumiy ta`lim maktabi",
+      "school №20"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.339625,
+    "lng": 69.263719
+  },
+  {
+    "id": "osm_way_412602136",
+    "name": [
+      "Школа №205",
+      "205-maktab",
+      "205-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.35765,
+    "lng": 69.368945
+  },
+  {
+    "id": "osm_way_417170556",
+    "name": [
+      "Музыкальная школа №21",
+      "Музыкальная школа №21",
+      "Музыкальная школа №21"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.215069,
+    "lng": 69.228834
+  },
+  {
+    "id": "osm_way_417204030",
+    "name": [
+      "Школа №23",
+      "Yuqorichirchiq tumani 23-maktab",
+      "Yuqorichirchiq tumani 23-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.224806,
+    "lng": 69.367002
+  },
+  {
+    "id": "osm_way_418253278",
+    "name": [
+      "Школа №51",
+      "51-maktab",
+      "51-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.329543,
+    "lng": 69.287686
+  },
+  {
+    "id": "osm_way_418253279",
+    "name": [
+      "Юнусабадский академический лицей при Ташкентском институте ирригации и мелиорации",
+      "Юнусабадский академический лицей при Ташкентском институте ирригации и мелиорации",
+      "Юнусабадский академический лицей при Ташкентском институте ирригации и мелиорации"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.329429,
+    "lng": 69.289394
+  },
+  {
+    "id": "osm_way_418886540",
+    "name": [
+      "Genesis education",
+      "Genesis education",
+      "Genesis education"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.273838,
+    "lng": 69.265358
+  },
+  {
+    "id": "osm_way_420460162",
+    "name": [
+      "Школа №213",
+      "213-maktab",
+      "213-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.242908,
+    "lng": 69.324775
+  },
+  {
+    "id": "osm_way_420761799",
+    "name": [
+      "школа №109",
+      "школа №109",
+      "school №109"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.324568,
+    "lng": 69.170946
+  },
+  {
+    "id": "osm_way_420798725",
+    "name": [
+      "Школа №14",
+      "Zangiota tumani 14-maktab",
+      "Zangiota tumani 14-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.253325,
+    "lng": 69.15053
+  },
+  {
+    "id": "osm_way_421076562",
+    "name": [
+      "Школа №316",
+      "Школа №316",
+      "Школа №316"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.34213,
+    "lng": 69.169046
+  },
+  {
+    "id": "osm_way_421270944",
+    "name": [
+      "Школа № 6",
+      "Школа № 6",
+      "School 6"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.21002,
+    "lng": 69.224025
+  },
+  {
+    "id": "osm_way_422331372",
+    "name": [
+      "Школа №300",
+      "300-maktab",
+      "300-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.221861,
+    "lng": 69.214056
+  },
+  {
+    "id": "osm_way_422589601",
+    "name": [
+      "школа №100",
+      "100-maktab",
+      "100-maktab"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.273593,
+    "lng": 69.230251
+  },
+  {
+    "id": "osm_way_422603110",
+    "name": [
+      "Школа №243",
+      "Школа №243",
+      "Школа №243"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.342258,
+    "lng": 69.207425
+  },
+  {
+    "id": "osm_way_423054194",
+    "name": [
+      "Школа №92",
+      "Школа №92",
+      "Школа №92"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.33375,
+    "lng": 69.205222
+  },
+  {
+    "id": "osm_way_425974427",
+    "name": [
+      "Спортивная школа",
+      "Sport maktabi",
+      "Sport maktabi"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.248892,
+    "lng": 69.310855
+  },
+  {
+    "id": "osm_way_427981056",
+    "name": [
+      "Школа №10 имени А.С. Пушкина",
+      "10-chi sonli o`rta umumiy ta`lim maktabi",
+      "school №10"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.332651,
+    "lng": 69.262868
+  },
+  {
+    "id": "osm_way_428379562",
+    "name": [
+      "Музыкальная школа №7",
+      "7-musiqa maktabi",
+      "7-musiqa maktabi"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.302884,
+    "lng": 69.307265
+  },
+  {
+    "id": "osm_way_437402506",
+    "name": [
+      "Школа №14",
+      "14-maktab",
+      "14-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.290824,
+    "lng": 69.159474
+  },
+  {
+    "id": "osm_way_437402507",
+    "name": [
+      "Школа №38 \"Ором\"",
+      "38-maktab \"Orom\"",
+      "38-maktab \"Orom\""
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.315201,
+    "lng": 69.174766
+  },
+  {
+    "id": "osm_way_437981067",
+    "name": [
+      "Muhammad al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalari Universiteti akademik litseyi",
+      "Muhammad al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalari Universiteti akademik litseyi",
+      "Muhammad al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalari Universiteti akademik litseyi"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.339766,
+    "lng": 69.296774
+  },
+  {
+    "id": "osm_way_439884119",
+    "name": [
+      "Школа №114",
+      "114 maktab",
+      "114 maktab"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.263639,
+    "lng": 69.193649
+  },
+  {
+    "id": "osm_way_441554713",
+    "name": [
+      "Школа №179",
+      "Школа №179",
+      "School №179"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.295589,
+    "lng": 69.207997
+  },
+  {
+    "id": "osm_way_442002277",
+    "name": [
+      "Школа №304",
+      "Школа №304",
+      "Школа №304"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.194748,
+    "lng": 69.211822
+  },
+  {
+    "id": "osm_way_443595491",
+    "name": [
+      "Специализированная школа-интернат №101",
+      "Специализированная школа-интернат №101",
+      "Специализированная школа-интернат №101"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.336086,
+    "lng": 69.352448
+  },
+  {
+    "id": "osm_way_443750600",
+    "name": [
+      "Школа №98",
+      "98-maktab",
+      "98-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.353538,
+    "lng": 69.334914
+  },
+  {
+    "id": "osm_way_444854003",
+    "name": [
+      "Школа №281",
+      "281-maktab",
+      "281-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.267398,
+    "lng": 69.165448
+  },
+  {
+    "id": "osm_way_444857580",
+    "name": [
+      "Школа №233",
+      "Школа №233",
+      "Школа №233"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.357449,
+    "lng": 69.233443
+  },
+  {
+    "id": "osm_way_445028232",
+    "name": [
+      "Школа №85",
+      "Школа №85",
+      "Школа №85"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.313365,
+    "lng": 69.227403
+  },
+  {
+    "id": "osm_way_446106964",
+    "name": [
+      "Школа №238",
+      "238-maktab",
+      "238-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.292139,
+    "lng": 69.17235
+  },
+  {
+    "id": "osm_way_449485677",
+    "name": [
+      "Школа №105",
+      "Школа №105",
+      "School 105"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.343732,
+    "lng": 69.301078
+  },
+  {
+    "id": "osm_way_450766217",
+    "name": [
+      "Школа №141",
+      "Школа №141",
+      "Школа №141"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.315975,
+    "lng": 69.20911
+  },
+  {
+    "id": "osm_way_455010076",
+    "name": [
+      "Школа №23",
+      "23-maktab",
+      "23-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.282235,
+    "lng": 69.367179
+  },
+  {
+    "id": "osm_way_460494171",
+    "name": [
+      "школа № 223",
+      "223-maktab",
+      "223-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.358626,
+    "lng": 69.364473
+  },
+  {
+    "id": "osm_way_461299470",
+    "name": [
+      "Школа №42",
+      "Zangiota tumani 42-maktab",
+      "Zangiota tumani 42-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.179282,
+    "lng": 69.133411
+  },
+  {
+    "id": "osm_way_461921665",
+    "name": [
+      "Toshkent davlat sharqshunoslik instituti akademik litseyi",
+      "Toshkent davlat sharqshunoslik instituti akademik litseyi",
+      "Toshkent davlat sharqshunoslik instituti akademik litseyi"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.371342,
+    "lng": 69.270391
+  },
+  {
+    "id": "osm_way_464046405",
+    "name": [
+      "Школа интернат №105",
+      "Школа интернат №105",
+      "Школа интернат №105"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.340508,
+    "lng": 69.371831
+  },
+  {
+    "id": "osm_way_466581515",
+    "name": [
+      "Школа №4",
+      "Toshkent tumani 4-maktab",
+      "Toshkent tumani 4-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.386041,
+    "lng": 69.170886
+  },
+  {
+    "id": "osm_way_466584126",
+    "name": [
+      "Музыкальная школа №4",
+      "№4 musiqa maktabi",
+      "№4 musiqa maktabi"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.272162,
+    "lng": 69.274916
+  },
+  {
+    "id": "osm_way_474288855",
+    "name": [
+      "Школа №39",
+      "Zangiota tumani 39-maktab",
+      "Zangiota tumani 39-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.24319,
+    "lng": 69.142071
+  },
+  {
+    "id": "osm_way_486767317",
+    "name": [
+      "Школа №5",
+      "Qibray tumani 5-maktab",
+      "Qibray tumani 5-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.38432,
+    "lng": 69.358048
+  },
+  {
+    "id": "osm_way_488402249",
+    "name": [
+      "Школа №43",
+      "43-maktab",
+      "43-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.32569,
+    "lng": 69.287899
+  },
+  {
+    "id": "osm_way_490653327",
+    "name": [
+      "Академический лицей при ТМА",
+      "TMA qoshidagi akademik litsey",
+      "Academic lyceum under TMA"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.356726,
+    "lng": 69.174008
+  },
+  {
+    "id": "osm_way_491131129",
+    "name": [
+      "Школа №8",
+      "Toshkent tumani 8-maktab",
+      "Toshkent tumani 8-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.372647,
+    "lng": 69.325029
+  },
+  {
+    "id": "osm_way_502806854",
+    "name": [
+      "Школа №54",
+      "O'rtachirchiq tumani 54-maktab",
+      "O'rtachirchiq tumani 54-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.1882,
+    "lng": 69.328894
+  },
+  {
+    "id": "osm_way_504136845",
+    "name": [
+      "Школа №19",
+      "19-maktab",
+      "school №19"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.326982,
+    "lng": 69.257795
+  },
+  {
+    "id": "osm_way_510369859",
+    "name": [
+      "Школа №185",
+      "185-maktab",
+      "185-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.353253,
+    "lng": 69.232847
+  },
+  {
+    "id": "osm_way_521748977",
+    "name": [
+      "Школа №59",
+      "59-maktab",
+      "Secondary general education school number 59"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.322976,
+    "lng": 69.247654
+  },
+  {
+    "id": "osm_way_523270591",
+    "name": [
+      "Школа №150",
+      "150-Maktab",
+      "School №150"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.349467,
+    "lng": 69.266345
+  },
+  {
+    "id": "osm_way_543832168",
+    "name": [
+      "Школа №11",
+      "11-Maktab",
+      "Secondary school №11"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.339816,
+    "lng": 69.232716
+  },
+  {
+    "id": "osm_way_553817678",
+    "name": [
+      "Школа №39",
+      "Школа №39",
+      "Школа №39"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.33521,
+    "lng": 69.199166
+  },
+  {
+    "id": "osm_way_568768017",
+    "name": [
+      "Школа №314",
+      "314 maktab",
+      "314 maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.345979,
+    "lng": 69.175616
+  },
+  {
+    "id": "osm_way_581603405",
+    "name": [
+      "Специализированная школа №130",
+      "Специализированная школа №130",
+      "Специализированная школа №130"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.308475,
+    "lng": 69.339578
+  },
+  {
+    "id": "osm_way_591218284",
+    "name": [
+      "Школа №155",
+      "155 Maktab",
+      "School 155"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.284926,
+    "lng": 69.327382
+  },
+  {
+    "id": "osm_way_598014113",
+    "name": [
+      "Общеобразовательная средняя школа №24",
+      "24-chi sonli o`rta umumiy ta`lim maktabi",
+      "Secondary school №24"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.33558,
+    "lng": 69.232785
+  },
+  {
+    "id": "osm_way_598274817",
+    "name": [
+      "Академический Лицей при Ташкентском архитектурно-строительном институте",
+      "Toshkent arxitektura-qurilish universiteti akedemik litseyi",
+      "Academic lyceum under Tashkent Institute of Architecture and Civil Engineering"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.351126,
+    "lng": 69.254053
+  },
+  {
+    "id": "osm_way_602971723",
+    "name": [
+      "Школа №202",
+      "202 maktab",
+      "School 202"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.263394,
+    "lng": 69.182766
+  },
+  {
+    "id": "osm_way_611141790",
+    "name": [
+      "Школа №40",
+      "Школа №40",
+      "Школа №40"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.323361,
+    "lng": 69.207061
+  },
+  {
+    "id": "osm_way_613707365",
+    "name": [
+      "Специальная школа №66",
+      "Специальная школа №66",
+      "Special school №66"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.28549,
+    "lng": 69.22849
+  },
+  {
+    "id": "osm_way_628550463",
+    "name": [
+      "Школа №70",
+      "maktab-70",
+      "maktab-70"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.335777,
+    "lng": 69.286043
+  },
+  {
+    "id": "osm_way_656421682",
+    "name": [
+      "Школа № 52",
+      "52-maktab",
+      "52-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.21373,
+    "lng": 69.339952
+  },
+  {
+    "id": "osm_way_662915882",
+    "name": [
+      "Школа №191",
+      "191 maktab",
+      "191 maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.359621,
+    "lng": 69.220729
+  },
+  {
+    "id": "osm_way_664583689",
+    "name": [
+      "Музыкалная школа №28",
+      "Музыкалная школа №28",
+      "Special music school №28"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.316899,
+    "lng": 69.18171
+  },
+  {
+    "id": "osm_way_664583690",
+    "name": [
+      "Школа №4",
+      "4-maktab",
+      "4-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.316549,
+    "lng": 69.182189
+  },
+  {
+    "id": "osm_way_685593539",
+    "name": [
+      "Школа №13",
+      "Школа №13",
+      "Школа №13"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.309562,
+    "lng": 69.220612
+  },
+  {
+    "id": "osm_way_693708860",
+    "name": [
+      "Школа №168",
+      "Школа №168",
+      "School №168"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.287329,
+    "lng": 69.22439
+  },
+  {
+    "id": "osm_way_696154495",
+    "name": [
+      "Школа №55",
+      "55-Maktab",
+      "School No:55"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.228675,
+    "lng": 69.209213
+  },
+  {
+    "id": "osm_way_710700748",
+    "name": [
+      "Школа №25",
+      "25 maktab",
+      "25 maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.22409,
+    "lng": 69.291124
+  },
+  {
+    "id": "osm_way_718780632",
+    "name": [
+      "Школа интернат №100",
+      "100 школа интернат",
+      "100 школа интернат"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.345263,
+    "lng": 69.217095
+  },
+  {
+    "id": "osm_way_720877100",
+    "name": [
+      "Maple Bear Canadian School",
+      "Maple Bear Canadian School",
+      "Maple Bear Canadian School"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.331199,
+    "lng": 69.381536
+  },
+  {
+    "id": "osm_way_724287499",
+    "name": [
+      "Школа №297",
+      "297-maktab",
+      "297-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.282061,
+    "lng": 69.138445
+  },
+  {
+    "id": "osm_way_724607164",
+    "name": [
+      "Школа №8",
+      "Zangiota tumani 8-maktab",
+      "Zangiota tumani 8-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.307302,
+    "lng": 69.132486
+  },
+  {
+    "id": "osm_way_725746912",
+    "name": [
+      "Школа №330",
+      "330-maktab",
+      "330-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.22383,
+    "lng": 69.203056
+  },
+  {
+    "id": "osm_way_744561308",
+    "name": [
+      "Школа №63",
+      "63-maktab",
+      "School №63"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.352351,
+    "lng": 69.286348
+  },
+  {
+    "id": "osm_way_798103074",
+    "name": [
+      "Школа №115",
+      "115 maktab",
+      "school №115"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.326664,
+    "lng": 69.260996
+  },
+  {
+    "id": "osm_way_808003716",
+    "name": [
+      "Вестминстерская международная школа в Ташкенте",
+      "Westminster International School of Tashkent",
+      "Westminster International School of Tashkent"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.336948,
+    "lng": 69.31733
+  },
+  {
+    "id": "osm_way_825345705",
+    "name": [
+      "Школа №337",
+      "maktab 337",
+      "school №337"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.215818,
+    "lng": 69.304771
+  },
+  {
+    "id": "osm_way_863721403",
+    "name": [
+      "Школа №1",
+      "1-maktab",
+      "Secondary school №1"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.32996,
+    "lng": 69.229773
+  },
+  {
+    "id": "osm_way_890008492",
+    "name": [
+      "Школа №329",
+      "329-maktab",
+      "329-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.222817,
+    "lng": 69.203678
+  },
+  {
+    "id": "osm_way_894828828",
+    "name": [
+      "Школа-интернат им. Мирзо Улугбека",
+      "Школа-интернат им. Мирзо Улугбека",
+      "Школа-интернат им. Мирзо Улугбека"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.329135,
+    "lng": 69.294148
+  },
+  {
+    "id": "osm_way_915518595",
+    "name": [
+      "Президентская школа в Ташкенте",
+      "Toshkent shahridagi prezident maktabi",
+      "Presidential School in Tashkent"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.338106,
+    "lng": 69.342258
+  },
+  {
+    "id": "osm_way_971724151",
+    "name": [
+      "Школа №23",
+      "Zangiota tumani 23-maktab",
+      "Zangiota tumani 23-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.19047,
+    "lng": 69.126755
+  },
+  {
+    "id": "osm_way_971724166",
+    "name": [
+      "Школа № 27",
+      "Zangiota tumani 27-maktab",
+      "Zangiota tumani 27-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.199337,
+    "lng": 69.159583
+  },
+  {
+    "id": "osm_way_996855006",
+    "name": [
+      "Центр тестирования водителей",
+      "Toshkent imtihon markazi",
+      "Toshkent imtihon markazi"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.206677,
+    "lng": 69.243619
+  },
+  {
+    "id": "osm_way_997330827",
+    "name": [
+      "Школа №331",
+      "331-maktab",
+      "331-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.211089,
+    "lng": 69.198666
+  },
+  {
+    "id": "osm_way_1039511418",
+    "name": [
+      "Profi School",
+      "Profi School",
+      "Profi School"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.284326,
+    "lng": 69.297572
+  },
+  {
+    "id": "osm_way_1054674517",
+    "name": [
+      "Школа №42",
+      "42-sonli umumta'lim maktabi",
+      "school №42"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.326287,
+    "lng": 69.243379
+  },
+  {
+    "id": "osm_way_1054674522",
+    "name": [
+      "Творческая школа им. Абдуллы Кадыри",
+      "Abdulla Qodiriy nomidagi ijod maktabi",
+      "School of creativity named after Abdulla Qadiri"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.330004,
+    "lng": 69.242291
+  },
+  {
+    "id": "osm_way_1056268205",
+    "name": [
+      "Узбекская международная школа \"Invento\"",
+      "Invento xalqaro maktabi",
+      "Uzbek International School \"Invento\""
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.319679,
+    "lng": 69.243625
+  },
+  {
+    "id": "osm_way_1083844394",
+    "name": [
+      "Школа №15",
+      "Zangiota tumani 15-maktab",
+      "Zangiota tumani 15-maktab"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.243164,
+    "lng": 69.145243
+  },
+  {
+    "id": "osm_way_1083856395",
+    "name": [
+      "Школа №23",
+      "23-maktab",
+      "23-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.236145,
+    "lng": 69.230014
+  },
+  {
+    "id": "osm_way_1083901466",
+    "name": [
+      "Zangiota tumani 2-maktab",
+      "Zangiota tumani 2-maktab",
+      "Zangiota tumani 2-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.331823,
+    "lng": 69.130744
+  },
+  {
+    "id": "osm_way_1083905035",
+    "name": [
+      "Школа №32",
+      "Zangiota tumani 32-maktab",
+      "Zangiota tumani 32-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.191926,
+    "lng": 69.153107
+  },
+  {
+    "id": "osm_way_1083905479",
+    "name": [
+      "Школа №36",
+      "Zangiota tumani 36-maktab",
+      "Zangiota tumani 36-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.218043,
+    "lng": 69.16174
+  },
+  {
+    "id": "osm_way_1083906846",
+    "name": [
+      "26-maktab",
+      "26-maktab",
+      "26-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.229089,
+    "lng": 69.280118
+  },
+  {
+    "id": "osm_way_1083907143",
+    "name": [
+      "Школа №9",
+      "Zangiota tumani 9-maktab",
+      "Zangiota tumani 9-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.330795,
+    "lng": 69.151509
+  },
+  {
+    "id": "osm_way_1084061478",
+    "name": [
+      "Школа №33",
+      "Zangiota tumani 33-maktab",
+      "Zangiota tumani 33-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.186804,
+    "lng": 69.155598
+  },
+  {
+    "id": "osm_way_1084062598",
+    "name": [
+      "Школа №34",
+      "Zangiota tumani 34-maktab",
+      "Zangiota tumani 34-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.201848,
+    "lng": 69.164893
+  },
+  {
+    "id": "osm_way_1084067126",
+    "name": [
+      "Школа №",
+      "maktab",
+      "maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.227318,
+    "lng": 69.130446
+  },
+  {
+    "id": "osm_way_1084068824",
+    "name": [
+      "Школа №41",
+      "41-maktab",
+      "41-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.207966,
+    "lng": 69.185402
+  },
+  {
+    "id": "osm_way_1084072899",
+    "name": [
+      "Школа №1",
+      "Toshkent tumani 1-maktab",
+      "Toshkent tumani 1-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.355173,
+    "lng": 69.143269
+  },
+  {
+    "id": "osm_way_1084075196",
+    "name": [
+      "Школа №3",
+      "Toshkent tumani 3-maktab",
+      "Toshkent tumani 3-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.377458,
+    "lng": 69.142686
+  },
+  {
+    "id": "osm_way_1084087456",
+    "name": [
+      "Школа №25",
+      "Toshkent tumani 25-maktab",
+      "Toshkent tumani 25-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.384942,
+    "lng": 69.322
+  },
+  {
+    "id": "osm_way_1084087558",
+    "name": [
+      "Школа №27",
+      "Toshkent tumani 27-maktab",
+      "Toshkent tumani 27-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.369708,
+    "lng": 69.167332
+  },
+  {
+    "id": "osm_way_1084347433",
+    "name": [
+      "Школа №24",
+      "Yuqorichirchiq tumani 24-maktab",
+      "Yuqorichirchiq tumani 24-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.183405,
+    "lng": 69.35639
+  },
+  {
+    "id": "osm_way_1085827319",
+    "name": [
+      "Школа №4",
+      "Qibray tumani 4-maktab",
+      "Qibray tumani 4-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.371242,
+    "lng": 69.381441
+  },
+  {
+    "id": "osm_way_1085858593",
+    "name": [
+      "Школа /№37",
+      "37-maktab",
+      "37-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.289638,
+    "lng": 69.390816
+  },
+  {
+    "id": "osm_way_1085864136",
+    "name": [
+      "Школа №25",
+      "Qibray tumani 25-maktab",
+      "Qibray tumani 25-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.360282,
+    "lng": 69.344305
+  },
+  {
+    "id": "osm_way_1087793954",
+    "name": [
+      "Школа №38",
+      "O'rtachirchiq tumani 38-maktab",
+      "O'rtachirchiq tumani 38-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.186355,
+    "lng": 69.317629
+  },
+  {
+    "id": "osm_way_1087794687",
+    "name": [
+      "Школа №45",
+      "45-maktab",
+      "45-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.181278,
+    "lng": 69.296306
+  },
+  {
+    "id": "osm_way_1090739246",
+    "name": [
+      "Школа №9",
+      "9-maktab",
+      "9-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.216203,
+    "lng": 69.323879
+  },
+  {
+    "id": "osm_way_1106554753",
+    "name": [
+      "Вундеркинд",
+      "Wunderkind",
+      "Wunderkind"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.311103,
+    "lng": 69.311596
+  },
+  {
+    "id": "osm_way_1154762660",
+    "name": [
+      "Лицей При ТГЭУ",
+      "TDIU Akademik litseyi",
+      "TDIU Akademik litseyi"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.307202,
+    "lng": 69.247632
+  },
+  {
+    "id": "osm_way_1166114071",
+    "name": [
+      "Общеобразовательная средняя школа №270",
+      "270-chi sonli o`rta umumiy ta`lim maktabi",
+      "Secondary school №270"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.237523,
+    "lng": 69.171765
+  },
+  {
+    "id": "osm_way_1196778089",
+    "name": [
+      "Oriental Private School",
+      "Oriental Private School",
+      "Oriental Private School"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.339006,
+    "lng": 69.26494
+  },
+  {
+    "id": "osm_way_1210854847",
+    "name": [
+      "Школа №332",
+      "Школа №332",
+      "Школа №332"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.212568,
+    "lng": 69.195445
+  },
+  {
+    "id": "osm_way_1212686630",
+    "name": [
+      "Школа №303",
+      "Школа №303",
+      "Школа №303"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.223614,
+    "lng": 69.183354
+  },
+  {
+    "id": "osm_way_1215885914",
+    "name": [
+      "Школа №242",
+      "Школа №243",
+      "Школа №243"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.369451,
+    "lng": 69.21016
+  },
+  {
+    "id": "osm_way_1215886061",
+    "name": [
+      "Школа №196",
+      "Школа №196",
+      "Школа №196"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.360021,
+    "lng": 69.219146
+  },
+  {
+    "id": "osm_way_1218041213",
+    "name": [
+      "Школа №183",
+      "Школа №183",
+      "School №183"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.292015,
+    "lng": 69.203641
+  },
+  {
+    "id": "osm_way_1221934340",
+    "name": [
+      "Школа №189",
+      "Школа №189",
+      "Школа №189"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.280681,
+    "lng": 69.187653
+  },
+  {
+    "id": "osm_way_1312468407",
+    "name": [
+      "Olmazor ixtisoslashtirilgan maktab",
+      "Olmazor ixtisoslashtirilgan maktab",
+      "Olmazor ixtisoslashtirilgan maktab"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.335121,
+    "lng": 69.248133
+  },
+  {
+    "id": "osm_way_1323491688",
+    "name": [
+      "Школа №50",
+      "50-maktab",
+      "50-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.313612,
+    "lng": 69.282628
+  },
+  {
+    "id": "osm_way_1376324530",
+    "name": [
+      "Школа №102",
+      "102-maktab",
+      "102-maktab"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.329589,
+    "lng": 69.220309
+  },
+  {
+    "id": "osm_way_1382050809",
+    "name": [
+      "Школа №2",
+      "Школа №2",
+      "Школа №2"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.199926,
+    "lng": 69.222223
+  },
+  {
+    "id": "osm_way_1382050819",
+    "name": [
+      "Школа №3",
+      "Школа №3",
+      "Школа №3"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.198135,
+    "lng": 69.217872
+  },
+  {
+    "id": "osm_way_1391022801",
+    "name": [
+      "Школа №356",
+      "356-maktab",
+      "356-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.21873,
+    "lng": 69.188958
+  },
+  {
+    "id": "osm_way_1447741500",
+    "name": [
+      "Школа №30",
+      "Zangiota tumani 30-maktab",
+      "Zangiota tumani 30-maktab"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.206117,
+    "lng": 69.120774
+  },
+  {
+    "id": "osm_way_1447859993",
+    "name": [
+      "Школа №10",
+      "Zangiota tumani 10-maktab",
+      "Zangiota tumani 10-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.307306,
+    "lng": 69.137214
+  },
+  {
+    "id": "osm_way_1447860711",
+    "name": [
+      "Zangiota tumani 251-maktab",
+      "Zangiota tumani 251-maktab",
+      "Zangiota tumani 251-maktab"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.27211,
+    "lng": 69.141264
+  },
+  {
+    "id": "osm_way_1448157745",
+    "name": [
+      "Школа №358",
+      "358-maktab",
+      "358-maktab"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.240793,
+    "lng": 69.366331
+  },
+  {
+    "id": "osm_way_1450810721",
+    "name": [
+      "Qibray tumani 46-maktab",
+      "Qibray tumani 46-maktab",
+      "Qibray tumani 46-maktab"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.356578,
+    "lng": 69.353679
+  },
+  {
+    "id": "osm_way_1491947619",
+    "name": [
+      "Школа №97",
+      "97-maktab",
+      "97-maktab"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.379289,
+    "lng": 69.304944
+  },
+  {
+    "id": "osm_way_1507997488",
+    "name": [
+      "Академический Лицей при ТТПУ",
+      "TTPU akademik litseyi",
+      "Academic Lyceum at TTPU"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.351425,
+    "lng": 69.224815
+  },
+  {
+    "id": "osm_way_1509364258",
+    "name": [
+      "Oxbridge International School",
+      "Oxbridge International School",
+      "Oxbridge International School"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.356509,
+    "lng": 69.373482
+  },
+  {
+    "id": "osm_way_1509370462",
+    "name": [
+      "HUMO School Academy",
+      "HUMO School Academy",
+      "HUMO School Academy"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.265888,
+    "lng": 69.230585
+  },
+  {
+    "id": "osm_way_1509383153",
+    "name": [
+      "The British School of Tashkent - new campus",
+      "The British School of Tashkent - new campus",
+      "The British School of Tashkent - new campus"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.326483,
+    "lng": 69.318219
+  },
+  {
+    "id": "osm_way_1509396910",
+    "name": [
+      "Goldstars International School",
+      "Goldstars International School",
+      "Goldstars International School"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.34324,
+    "lng": 69.232702
+  },
+  {
+    "id": "osm_way_1509653095",
+    "name": [
+      "Fortuna Education",
+      "Fortuna Education",
+      "Fortuna Education"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.299107,
+    "lng": 69.255395
+  },
+  {
+    "id": "osm_way_1509658140",
+    "name": [
+      "Asian Development School",
+      "Asian Development School",
+      "Asian Development School"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.264551,
+    "lng": 69.152873
+  },
+  {
+    "id": "osm_way_1509892751",
+    "name": [
+      "Lumos School - Chilonzor campus",
+      "Lumos School - Chilonzor campus",
+      "Lumos School - Chilonzor campus"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.273181,
+    "lng": 69.195224
+  },
+  {
+    "id": "osm_way_1509916332",
+    "name": [
+      "Sharjah International School",
+      "Sharjah International School",
+      "Sharjah International School"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.364907,
+    "lng": 69.262598
+  },
+  {
+    "id": "osm_way_1510142939",
+    "name": [
+      "Global Elite School",
+      "Global Elite School",
+      "Global Elite School"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.293029,
+    "lng": 69.186953
+  },
+  {
+    "id": "osm_way_1543952497",
+    "name": [
+      "Детская музыкально-художественная школа №12",
+      "12-sonli bolalar musiqa va san‘at maktabi",
+      "12-sonli bolalar musiqa va san‘at maktabi"
+    ],
+    "type": "school",
+    "district": 1,
+    "lat": 41.248353,
+    "lng": 69.321828
+  },
+  {
+    "id": "osm_way_1551984517",
+    "name": [
+      "School 21 - Школа Цифровых Технологий",
+      "School 21 - Reqamli Texnologiyalar Maktabi",
+      "School 21 - Digital Engineering School"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.338357,
+    "lng": 69.336018
+  },
+  {
+    "id": "osm_way_1553434803",
+    "name": [
+      "Школа №89",
+      "89-maktab",
+      "89-maktab"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.285585,
+    "lng": 69.25179
+  },
+  {
+    "id": "osm_way_1553443498",
+    "name": [
+      "Школа №135",
+      "135-maktab",
+      "135-maktab"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.288864,
+    "lng": 69.247298
+  },
+  {
+    "id": "osm_way_1553443500",
+    "name": [
+      "Ташкентская международная школа им. Улугбека",
+      "Ulugʻbek nomidagi Toshkent xalqaro maktabi",
+      "Tashkent International School named after Ulugbek"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.288228,
+    "lng": 69.245047
+  },
+  {
+    "id": "osm_way_1558923454",
+    "name": [
+      "Школа №73",
+      "73-maktab",
+      "School №73"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.294342,
+    "lng": 69.249237
+  },
+  {
+    "id": "osm_way_1563908207",
+    "name": [
+      "Школа №96",
+      "96-Maktab",
+      "School №96"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.349075,
+    "lng": 69.275366
+  },
+  {
+    "id": "osm_relation_1452353",
+    "name": [
+      "Школа №319",
+      "Школа №319",
+      "Школа №319"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.266747,
+    "lng": 69.237496
+  },
+  {
+    "id": "osm_relation_1456826",
+    "name": [
+      "Школа №278",
+      "Школа №278",
+      "Школа №278"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.36551,
+    "lng": 69.191431
+  },
+  {
+    "id": "osm_relation_1464483",
+    "name": [
+      "Школа №280",
+      "Школа №280",
+      "Школа №280"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.261641,
+    "lng": 69.157877
+  },
+  {
+    "id": "osm_relation_1685893",
+    "name": [
+      "Школа №208",
+      "Школа №208",
+      "Школа №208"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.335051,
+    "lng": 69.366961
+  },
+  {
+    "id": "osm_relation_1729150",
+    "name": [
+      "Школа № 301",
+      "301-maktab",
+      "301-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.222482,
+    "lng": 69.216754
+  },
+  {
+    "id": "osm_relation_1752814",
+    "name": [
+      "школа №69",
+      "школа №69",
+      "школа №69"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.317256,
+    "lng": 69.313997
+  },
+  {
+    "id": "osm_relation_1807538",
+    "name": [
+      "Школа №156",
+      "156",
+      "156"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.266496,
+    "lng": 69.3174
+  },
+  {
+    "id": "osm_relation_1951466",
+    "name": [
+      "Школа №82",
+      "82-chi sonli o`rta umumiy ta`lim maktabi",
+      "school №82"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.319971,
+    "lng": 69.228974
+  },
+  {
+    "id": "osm_relation_1954324",
+    "name": [
+      "Школа № 279",
+      "Школа № 279",
+      "Школа № 279"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.342716,
+    "lng": 69.388833
+  },
+  {
+    "id": "osm_relation_2228675",
+    "name": [
+      "Школа №284",
+      "284-maktab",
+      "284-maktab"
+    ],
+    "type": "school",
+    "district": 4,
+    "lat": 41.220976,
+    "lng": 69.217498
+  },
+  {
+    "id": "osm_relation_2283793",
+    "name": [
+      "Школа №201",
+      "201",
+      "201"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.251775,
+    "lng": 69.201948
+  },
+  {
+    "id": "osm_relation_2297293",
+    "name": [
+      "школа №298",
+      "школа №298",
+      "школа №298"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.281998,
+    "lng": 69.138438
+  },
+  {
+    "id": "osm_relation_2329743",
+    "name": [
+      "Школа №145",
+      "145-maktab",
+      "145-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.304238,
+    "lng": 69.287907
+  },
+  {
+    "id": "osm_relation_2333885",
+    "name": [
+      "Школа №72",
+      "Школа №72",
+      "Школа №72"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.299361,
+    "lng": 69.265293
+  },
+  {
+    "id": "osm_relation_2369763",
+    "name": [
+      "Школа №175",
+      "175-maktab",
+      "175-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.275622,
+    "lng": 69.289396
+  },
+  {
+    "id": "osm_relation_2415038",
+    "name": [
+      "ШКОЛА №328",
+      "328-maktab",
+      "328-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.293461,
+    "lng": 69.273647
+  },
+  {
+    "id": "osm_relation_2712886",
+    "name": [
+      "Музыкальная школа им. Успенского",
+      "Uspenskiy nomidagi musiqa maktabi",
+      "Uspenskiy Music School"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.308099,
+    "lng": 69.293374
+  },
+  {
+    "id": "osm_relation_5194462",
+    "name": [
+      "Школа №160",
+      "160-maktab",
+      "160-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.291946,
+    "lng": 69.262635
+  },
+  {
+    "id": "osm_relation_5298029",
+    "name": [
+      "Школа №107 им. Зои Космодемьянской",
+      "107-maktab nomidagi Zoya Kosmodemyanskaya",
+      "School №107 named after. of Zoya Kosmodemyanskaya"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.277,
+    "lng": 69.177146
+  },
+  {
+    "id": "osm_relation_5522570",
+    "name": [
+      "Школа №94",
+      "94-maktab",
+      "school №94"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.295968,
+    "lng": 69.283448
+  },
+  {
+    "id": "osm_relation_5588742",
+    "name": [
+      "Британскоя школа в Ташкенте",
+      "The British School of Tashkent - Sayram campus",
+      "The British School of Tashkent - Sayram campus"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.3296,
+    "lng": 69.324364
+  },
+  {
+    "id": "osm_relation_6630912",
+    "name": [
+      "Детская школа музыки и искусств №17",
+      "Детская школа музыки и искусств №17",
+      "Детская школа музыки и искусств №17"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.292692,
+    "lng": 69.29936
+  },
+  {
+    "id": "osm_relation_6667687",
+    "name": [
+      "Школа №30",
+      "30-maktab",
+      "30-maktab"
+    ],
+    "type": "school",
+    "district": 9,
+    "lat": 41.290204,
+    "lng": 69.318571
+  },
+  {
+    "id": "osm_relation_7130307",
+    "name": [
+      "bek School",
+      "bek School",
+      "bek School"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.376984,
+    "lng": 69.315913
+  },
+  {
+    "id": "osm_relation_7462941",
+    "name": [
+      "Школа №272",
+      "Школа №272",
+      "School 272"
+    ],
+    "type": "school",
+    "district": 7,
+    "lat": 41.357493,
+    "lng": 69.289785
+  },
+  {
+    "id": "osm_relation_7720490",
+    "name": [
+      "Школа № 9",
+      "Школа №9",
+      "Школа №9"
+    ],
+    "type": "school",
+    "district": 6,
+    "lat": 41.330363,
+    "lng": 69.278599
+  },
+  {
+    "id": "osm_relation_7786330",
+    "name": [
+      "Школа №64",
+      "64-maktab",
+      "64-maktab"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.311001,
+    "lng": 69.29289
+  },
+  {
+    "id": "osm_relation_8312422",
+    "name": [
+      "Республиканская специализированная школа-интернат искусств",
+      "Tasviriy va amaliy san’at maktab-internati",
+      "Republican Specialized Art Boarding School"
+    ],
+    "type": "school",
+    "district": 10,
+    "lat": 41.287053,
+    "lng": 69.167561
+  },
+  {
+    "id": "osm_relation_8333584",
+    "name": [
+      "школа №5",
+      "школа №5",
+      "школа №5"
+    ],
+    "type": "school",
+    "district": 2,
+    "lat": 41.319899,
+    "lng": 69.276908
+  },
+  {
+    "id": "osm_relation_8339112",
+    "name": [
+      "Школа №249",
+      "Школа №249",
+      "Школа №249"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.355379,
+    "lng": 69.191157
+  },
+  {
+    "id": "osm_relation_8339405",
+    "name": [
+      "Школа №29",
+      "29-maktab",
+      "29-maktab"
+    ],
+    "type": "school",
+    "district": 0,
+    "lat": 41.358114,
+    "lng": 69.184226
+  },
+  {
+    "id": "osm_relation_8421659",
+    "name": [
+      "Школа №144",
+      "144-maktab",
+      "School №144"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.282375,
+    "lng": 69.236806
+  },
+  {
+    "id": "osm_relation_8461264",
+    "name": [
+      "Школа №162",
+      "Школа №162",
+      "School №162"
+    ],
+    "type": "school",
+    "district": 5,
+    "lat": 41.285324,
+    "lng": 69.221103
+  },
+  {
+    "id": "osm_relation_9283160",
+    "name": [
+      "школа №171",
+      "школа №171",
+      "школа №171"
+    ],
+    "type": "school",
+    "district": 3,
+    "lat": 41.329402,
+    "lng": 69.336869
+  },
+  {
+    "id": "osm_relation_9743449",
+    "name": [
+      "Эврика",
+      "Evrika",
+      "Evrika"
+    ],
+    "type": "school",
+    "district": 11,
+    "lat": 41.190605,
+    "lng": 69.210885
+  },
+  {
+    "id": "osm_relation_19686850",
+    "name": [
+      "Школа №237",
+      "Школа №237",
+      "Школа №237"
+    ],
+    "type": "school",
+    "district": 8,
+    "lat": 41.259546,
+    "lng": 69.256426
+  }
+]

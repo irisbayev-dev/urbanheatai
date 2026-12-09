@@ -30,8 +30,17 @@ export default async function handler(req: ApiReq, res: ApiRes) {
         prisma.volunteerEvent.findMany({ orderBy: { date: 'asc' } }),
         prisma.user.findMany({
           orderBy: { treesCount: 'desc' },
-          take: 30,
-          select: { id: true, deviceId: true, name: true, district: true, treesCount: true, avatarId: true, drops: true },
+          take: 100,
+          select: {
+            id: true,
+            deviceId: true,
+            name: true,
+            district: true,
+            treesCount: true,
+            avatarId: true,
+            drops: true,
+            territoryMembers: { select: { territoryId: true } },
+          },
         }),
         prisma.review.findMany({ orderBy: { createdAt: 'desc' }, take: 30 }),
       ]);
@@ -44,7 +53,7 @@ export default async function handler(req: ApiReq, res: ApiRes) {
       usersCount,
       territoryMembers,
       districtsCount: 12,
-      avgNdvi: plotAgg._avg.ndviValue != null ? Number(plotAgg._avg.ndviValue.toFixed(1)) : 24.8,
+      avgNdvi: plotAgg._avg.ndviValue != null ? Number(plotAgg._avg.ndviValue.toFixed(1)) : 0,
       ndviSamples: plotAgg._count.ndviValue,
       plotsCount: plotAgg._count.id,
       postsCount,

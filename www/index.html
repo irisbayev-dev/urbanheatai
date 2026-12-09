@@ -925,7 +925,7 @@ body.in-landing .app,body.in-landing nav.bottom{display:none!important}
  <section class="view" id="v-terr">
   <div class="split">
    <div>
-    <div class="card"><h2 data-t="tr_title"></h2><p class="mut" data-t="tr_desc"></p><div id="orgList"></div><p class="mut" data-t="demo_data"></p></div>
+    <div class="card"><h2 data-t="tr_title"></h2><p class="mut" data-t="tr_desc"></p><div class="row" style="margin-bottom:10px"><input id="orgSearch" placeholder="🔍 Поиск школы или организации..." oninput="renderTerr()"><select id="orgDistFilter" onchange="renderTerr()"><option value="-1">Все районы</option></select></div><div id="orgList"></div></div>
    </div>
    <aside>
     <div class="card" id="myOrgCard"></div>
@@ -944,7 +944,7 @@ body.in-landing .app,body.in-landing nav.bottom{display:none!important}
  <!-- VOLUNTEERS -->
  <section class="view" id="v-vol">
   <div class="split">
-   <div class="card"><h2 data-t="v_title"></h2><p class="mut" data-t="v_desc"></p><div id="evList"></div><p class="mut" data-t="demo_data"></p></div>
+   <div class="card"><h2 data-t="v_title"></h2><p class="mut" data-t="v_desc"></p><div id="evList"></div></div>
    <aside>
     <div class="card"><h2 data-t="v_prof"></h2>
      <label class="ck"><input type="checkbox" id="vOn"> <span data-t="v_iam"></span></label>
@@ -998,7 +998,7 @@ body.in-landing .app,body.in-landing nav.bottom{display:none!important}
   <div class="card"><h2 data-t="rk_ladder"></h2><div class="ladder" id="ladder"></div></div>
   <div class="card">
    <div class="seg" id="segRank"><button data-m="people" class="on" data-t="rk_people"></button><button data-m="dist" data-t="rk_dist"></button><button data-m="orgs" data-t="rk_orgs"></button><button data-m="reviews" data-t="rk_rev"></button></div>
-   <div id="rankList"></div><p class="mut" data-t="demo_data"></p>
+   <div id="rankList"></div>
   </div>
  </section>
 
@@ -1544,20 +1544,6 @@ const SEAS={
 };
 const REC=[{id:'pet',k:'rc_pet',r:8},{id:'caps',k:'rc_caps',r:15},{id:'paper',k:'rc_paper',r:4},{id:'alu',k:'rc_alu',r:12},{id:'tex',k:'rc_tex',r:6}];
 const POINTS=[["Эко-пункт Чорсу","Chorsu eko-punkti","Chorsu eco point"],["Эко-пункт Юнусабад-4","Yunusobod-4 eko-punkti","Yunusobod-4 eco point"],["Эко-пункт Чиланзар-9","Chilonzor-9 eko-punkti","Chilonzor-9 eco point"],["Мобильный пункт на акции","Aksiyadagi mobil punkt","Mobile point at events"]];
-const PEOPLE=[["Madina Yusupova",7,412,'peacock'],["Aziz Karimov",3,356,'leopard'],["Dilnoza Rahimova",5,240,'owl'],["Timur Ahmedov",8,187,'tree'],["Sevara Nazarova",6,133,'bee'],["Behzod Tursunov",4,96,'hedge'],["Nigora Aliyeva",2,71,'sun'],["Jasur Ismoilov",10,48,'leaf'],["Kamila Hasanova",0,29,'drop'],["Otabek Sobirov",9,14,'sprout'],["Lola Mirzayeva",1,7,'bug'],["Shahzod Ergashev",11,3,'sprout']];
-const ORGS0=[
- {id:'o1',name:["Школа №64","64-maktab","School No. 64"],type:'school',d:7,score:1840,members:126,trees:212},
- {id:'o2',name:["ООО «Зелёный двор»","«Yashil hovli» MChJ","Green Yard LLC"],type:'company',d:3,score:1510,members:48,trees:175},
- {id:'o3',name:["Махалля «Навбахор»","«Navbahor» mahallasi","Navbahor Mahalla"],type:'mahalla',d:5,score:1290,members:210,trees:140},
- {id:'o4',name:["Лицей «Ёшлик»","«Yoshlik» litseyi","Yoshlik Lyceum"],type:'school',d:8,score:980,members:87,trees:101},
- {id:'o5',name:["Текстильная фабрика «Пахта»","«Paxta» to‘qimachilik fabrikasi","Paxta Textile Factory"],type:'company',d:4,score:760,members:64,trees:83},
- {id:'o6',name:["Колледж строительства","Qurilish kolleji","Construction College"],type:'school',d:9,score:540,members:41,trees:57}];
-const EV0=[
- {id:'e1',date:'2026-12-06',d:7,n:["Мульчирование и утепление саженцев","Ko‘chatlarni mulchalash va isitish","Mulching and insulating saplings"],slots:20,taken:13,rew:30},
- {id:'e2',date:'2026-12-13',d:5,n:["Сбор пластиковых крышек для значков","Nishonlar uchun plastik qopqoq yig‘ish","Collecting plastic caps for pins"],slots:30,taken:17,rew:25},
- {id:'e3',date:'2026-12-20',d:2,n:["Побелка стволов и обрезка сухих веток","Tanalarni oqlash va quruq shoxlarni kesish","Whitewashing trunks and pruning dead wood"],slots:15,taken:6,rew:30},
- {id:'e4',date:'2027-02-21',d:4,n:["Подготовка посадочных ям к весне","Bahorga ekish chuqurlarini tayyorlash","Digging planting pits for spring"],slots:25,taken:4,rew:40},
- {id:'e5',date:'2027-03-07',d:9,n:["Весенний хашар: 200 деревьев","Bahorgi hashar: 200 daraxt","Spring hashar: 200 trees"],slots:80,taken:22,rew:60}];
 const TASKS={t_plant:{r:50,m:'insp',chk:a=>a.veg>=.06&&(a.soil+a.hard)>=.05,tree:1},t_clean:{r:20,m:'insp',chk:a=>!a.dark&&a.sharp},t_white:{r:12,m:'insp',chk:a=>a.white>=.02&&a.veg+a.soil+a.yellow>=.03},t_leaf:{r:8,m:'bio',chk:a=>a.veg+a.yellow>=.25},t_shade:{r:10,m:'bio',chk:a=>a.veg>=.1&&a.contrast>.18},t_water:{r:10,m:'adv',chk:a=>a.soil>=.04},t_mulch:{r:15,m:'adv',chk:a=>a.soil>=.05}};
 
 /* ================= STATE & HYBRID PRISMA API ================= */
@@ -1570,17 +1556,18 @@ S=Object.assign(fresh(),S);
 if(!S.deviceId){S.deviceId='dev_'+Date.now()+'_'+Math.random().toString(36).slice(2,8)}
 const isAuthed=()=>!!(S.userId&&S.userEmail);
 function applyServerUser(u){if(!u)return;if(u.id)S.userId=u.id;if(u.email)S.userEmail=u.email;S.user={name:u.name||(S.user&&S.user.name)||'Guest',d:typeof u.district==='number'?u.district:0,av:u.avatarId||'sprout'};if(typeof u.drops==='number')S.drops=u.drops;if(typeof u.treesCount==='number')S.trees=u.treesCount;if(typeof u.shrubsCount==='number')S.shrubs=u.shrubsCount;if(typeof u.streakDays==='number')S.streak.n=u.streakDays;if(typeof u.streakBest==='number')S.streak.best=u.streakBest;if(typeof u.streakWilted==='boolean')S.streak.wilted=u.streakWilted;if(typeof u.xp==='number')S.game.xp=u.xp;if(typeof u.waterLevel==='number')S.game.water=u.waterLevel;if(typeof u.healthLevel==='number')S.game.health=u.healthLevel;if(Array.isArray(u.unlockedAvatars)&&u.unlockedAvatars.length)S.owned=u.unlockedAvatars;if(Array.isArray(u.ownedMerch))S.orders=u.ownedMerch}
-let apiOnline=false,serverOrgs=null,serverEvents=null,serverLeaderboard=null,syncTimer=null;
+let apiOnline=false,serverOrgs=[],serverEvents=[],serverLeaderboard=[],serverReviews=[],syncTimer=null;
 async function apiFetch(path,opts){try{const ctrl=new AbortController();const t0=setTimeout(()=>ctrl.abort(),4500);const r=await fetch(API_BASE_URL+path,Object.assign({headers:{'Content-Type':'application/json'},signal:ctrl.signal},opts||{}));clearTimeout(t0);if(!r.ok)return null;return await r.json()}catch(e){return null}}
 function scheduleSyncUser(){if(!S.user&&!isAuthed())return;clearTimeout(syncTimer);syncTimer=setTimeout(()=>{apiFetch('/api/user/sync',{method:'POST',body:JSON.stringify({userId:S.userId||undefined,deviceId:S.deviceId,name:S.user.name,district:S.user.d,avatarId:S.user.av,drops:S.drops,treesCount:S.trees,shrubsCount:S.shrubs,streakDays:S.streak.n,streakBest:S.streak.best,streakWilted:S.streak.wilted,lastWateredAt:S.streak.last?S.streak.last+'T12:00:00.000Z':null,xp:S.game.xp,waterLevel:S.game.water,healthLevel:S.game.health,unlockedAvatars:S.owned,ownedMerch:S.orders,lang})})},700)}
 function isMySrvMsg(m){if(S.userId&&m.senderId)return m.senderId===S.userId;if(S.deviceId&&m.senderDeviceId)return m.senderDeviceId===S.deviceId;return !!(S.user&&m.senderName===S.user.name)}
 function mapSrvMsg(m){return {id:m.id,me:isMySrvMsg(m)?1:0,f:m.senderName,av:m.senderAvatar||'sprout',txt:m.text,t:new Date(m.createdAt).getTime()}}
 async function apiBootstrap(){const q='deviceId='+encodeURIComponent(S.deviceId)+(S.userId?'&userId='+encodeURIComponent(S.userId):'');const j=await apiFetch('/api/bootstrap?'+q);if(!j||!j.ok)return;apiOnline=true;if(isAuthed()&&j.user)applyServerUser(j.user);
- if(Array.isArray(j.territories)&&j.territories.length){serverOrgs=j.territories.map(o=>{if(o.joined)S.myOrg=o.id;return{id:o.id,name:o.name,type:o.type,d:o.district,score:o.points,members:o.membersCount,trees:o.treesCount,area:o.areaSqm}})}
- if(Array.isArray(j.events)&&j.events.length){serverEvents=j.events.map(e=>{if(e.joined)S.evJoined[e.id]=1;if(e.checkedIn)S.evDone[e.id]=Date.now();return{id:e.id,date:e.date,d:e.district,n:e.title,slots:e.maxSpots,taken:e.currentSpots,rew:e.rewardDrops}})}
- if(Array.isArray(j.leaderboard)&&j.leaderboard.length){serverLeaderboard=j.leaderboard.filter(u=>u.deviceId!==S.deviceId).map(u=>[u.name,u.district,u.treesCount,u.avatarId])}
- if(Array.isArray(j.chats)){j.chats.forEach(r=>{const msgs=(r.messages||[]).map(mapSrvMsg);if(S.chats[r.id]){if(msgs.length)S.chats[r.id].msgs=msgs}else{S.chats[r.id]={id:r.id,type:r.type||'group',tk:r.id==='c_all'?'ch_all':undefined,title:tri(r.title),av:r.avatarId||'tree',members:1240,unread:0,msgs}}})}
- save(false);renderAll()}
+ if(Array.isArray(j.territories)){serverOrgs=j.territories.map(o=>{if(o.joined)S.myOrg=o.id;return{id:o.id,name:o.name,type:o.type,d:o.district,score:o.points,members:o.membersCount,trees:o.treesCount,lat:o.lat,lng:o.lng,geo:o.polygonGeoJson,area:o.areaSqm}})}
+ if(Array.isArray(j.events)){serverEvents=j.events.map(e=>{if(e.joined)S.evJoined[e.id]=1;if(e.checkedIn)S.evDone[e.id]=Date.now();return{id:e.id,date:e.date,d:e.district,n:e.title,slots:e.maxSpots,taken:e.currentSpots,rew:e.rewardDrops}})}
+ if(Array.isArray(j.leaderboard)){serverLeaderboard=j.leaderboard.filter(u=>u.deviceId!==S.deviceId&&u.id!==S.userId).map(u=>({id:u.id,name:u.name,d:u.district,tr:u.treesCount,av:u.avatarId,terrIds:(u.territoryMembers||[]).map(m=>m.territoryId)}))}
+ if(Array.isArray(j.reviews)){serverReviews=j.reviews}
+ if(Array.isArray(j.chats)){j.chats.forEach(r=>{const msgs=(r.messages||[]).map(mapSrvMsg);if(S.chats[r.id]){if(msgs.length)S.chats[r.id].msgs=msgs}else{S.chats[r.id]={id:r.id,type:r.type||'group',tk:r.id==='c_all'?'ch_all':undefined,title:tri(r.title),av:r.avatarId||'tree',members:serverLeaderboard.length+(S.user?1:0),unread:0,msgs}}})}
+ save(false);if(typeof renderMapLocations==='function')renderMapLocations();renderAll()}
 function apiSavePlot(){if(!poly)return;const c=center();apiFetch('/api/plots',{method:'POST',body:JSON.stringify({deviceId:S.deviceId,district:S.user?S.user.d:0,lat:c.lat,lng:c.lon,polygonGeoJson:geometry().geometry,areaSqm:Math.round(area()),ndviValue:greenPct,temperatureC:parseFloat($('temp').textContent)||null,stage:stageOf(S.game.xp),health:S.game.health})})}
 const save=(syncRemote=true)=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(syncRemote)scheduleSyncUser()};
 const dstr=d=>{const z=new Date(d);return z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0')};
@@ -1622,7 +1609,7 @@ function go(v){if(!NAV.some(n=>n[0]===v))v='home';cur=v;document.querySelectorAl
  renderView(v)}
 window.go=go;
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h==='landing'&&!window.Capacitor){openLanding();return}if(h&&NAV.some(n=>n[0]===h)){document.body.classList.remove('in-landing');go(h)}});
-function fillDistricts(){document.querySelectorAll('.dsel').forEach(s=>{const v=s.value;s.innerHTML=D.map((d,i)=>`<option value="${i}">${d[li]}</option>`).join('');if(v)s.value=v});const ot=$('oType'),ov=ot.value;ot.innerHTML=['school','company','mahalla','ngo'].map(k=>`<option value="${k}">${t('ty_'+k)}</option>`).join('');if(ov)ot.value=ov}
+function fillDistricts(){document.querySelectorAll('.dsel').forEach(s=>{const v=s.value;s.innerHTML=D.map((d,i)=>`<option value="${i}">${d[li]}</option>`).join('');if(v)s.value=v});const df=$('orgDistFilter');if(df){const dv=df.value;df.innerHTML=`<option value="-1">${lang==='en'?'All districts':lang==='uz'?'Barcha tumanlar':'Все районы'}</option>`+D.map((d,i)=>`<option value="${i}">${d[li]}</option>`).join('');if(dv!==undefined&&dv!=='')df.value=dv}const ot=$('oType'),ov=ot.value;ot.innerHTML=['school','company','mahalla','ngo'].map(k=>`<option value="${k}">${t('ty_'+k)}</option>`).join('');if(ov)ot.value=ov}
 
 /* ================= ANIMATIONS & TOP / HOME ================= */
 function animateNum(el,target,dur=520){if(!el)return;const end=Math.max(0,Math.round(+target||0));const start=Math.max(0,parseInt((el.dataset.val??el.textContent).replace(/\D/g,''),10)||0);el.dataset.val=end;if(start===end||window.matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(end);return}const t0=performance.now();const step=now=>{const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(start+(end-start)*e));if(p<1)requestAnimationFrame(step);else el.textContent=fmt(end)};requestAnimationFrame(step)}
@@ -1756,7 +1743,7 @@ async function doTask(file){const tk=S.tasks.find(x=>x.id===taskFor);taskFor=nul
 
 /* ================= REPORT ================= */
 window.openReport=()=>{const s=$('rOrg');s.innerHTML=`<option value="">${t('rp_none')}</option>`+allOrgs().map(o=>`<option value="${o.id}">${esc(tri(o.name))}</option>`).join('');s.value=S.myOrg||'';$('rStatus').style.display='none';$('rFile').value='';$('mRep').classList.add('on')};
-function allOrgs(){return (serverOrgs||ORGS0).concat(S.orgs).map(o=>{const j=S.joined[o.id]||{t:0,s:0};return Object.assign({},o,{score:o.score+j.s,trees:o.trees+j.t,members:o.members+(!serverOrgs&&S.myOrg===o.id?1:0)})})}
+function allOrgs(){const ids=new Set(serverOrgs.map(o=>o.id));const extra=(S.orgs||[]).filter(o=>!ids.has(o.id));return serverOrgs.concat(extra).map(o=>{const j=S.joined[o.id]||{t:0,s:0};return Object.assign({},o,{score:o.score+j.s,trees:o.trees+j.t})})}
 function creditOrg(n,orgId){const id=orgId===undefined?S.myOrg:orgId;if(!id)return;S.joined[id]=S.joined[id]||{t:0,s:0};S.joined[id].t+=n;S.joined[id].s+=n*10}
 async function sendReport(){const f=$('rFile').files[0],rs=$('rStatus');rs.style.display='block';if(!f){rs.textContent=t('rp_nofile');return}
  const im=await loadImg(f),cv=toCanvas(im,160),A=analyze(cv);if(isDup(ahash(cv))){rs.textContent=t('a_dup');return}
@@ -1766,11 +1753,20 @@ async function sendReport(){const f=$('rFile').files[0],rs=$('rStatus');rs.style
  addDrops(pts,'h_tree');rs.textContent=t('rp_ok',pts);renderAll()}
 
 /* ================= TERRITORIES ================= */
-function orgRank(){return allOrgs().sort((a,b)=>b.score-a.score)}
-function renderTerr(){const list=orgRank(),maxSc=Math.max(1,list[0]?list[0].score:1);
- $('orgList').innerHTML=list.map((o,i)=>{
-  const pct=Math.max(6,Math.round(100*o.score/maxSc));
-  const areaBit=o.geo?` • ${t('tr_area')} ${fmtArea(o.area)}`:'';
+function orgRank(){return allOrgs().sort((a,b)=>b.score-a.score||b.trees-a.trees||b.members-a.members)}
+function renderTerr(){const all=orgRank(),maxSc=Math.max(1,all[0]?all[0].score:1);
+ const q=($('orgSearch')?$('orgSearch').value:'').trim().toLowerCase();
+ const df=$('orgDistFilter')?+$('orgDistFilter').value:-1;
+ const filtered=all.filter(o=>{
+  if(df>=0&&o.d!==df)return false;
+  if(q){const nm=Array.isArray(o.name)?o.name.join(' ').toLowerCase():String(o.name||'').toLowerCase();if(!nm.includes(q))return false}
+  return true;
+ });
+ const shown=filtered.slice(0,80);
+ $('orgList').innerHTML=(filtered.length?`<div class="mut" style="margin-bottom:8px">${shown.length} / ${filtered.length}</div>`+shown.map((o,i)=>{
+  const pct=o.score>0?Math.max(6,Math.round(100*o.score/maxSc)):0;
+  const areaBit=o.area?` • ${t('tr_area')} ${fmtArea(o.area)}`:'';
+  const hasLoc=o.geo||(o.lat!=null&&o.lng!=null);
   return `<div class="ecard">
    <div class="ecard-top">
     <div class="ecard-title" data-top="o:${o.id}" role="button" tabindex="0">${i+1}. ${esc(tri(o.name))} ›</div>
@@ -1779,30 +1775,32 @@ function renderTerr(){const list=orgRank(),maxSc=Math.max(1,list[0]?list[0].scor
    <div class="ecard-meta">${D[o.d][li]} • ${t('ty_'+o.type)} • ${fmt(o.members)} ${t('tr_members')} • 🌳 ${fmt(o.trees)}${areaBit}</div>
    <div class="bar" style="height:6px"><i style="width:${pct}%"></i></div>
    <div class="ecard-acts">
-    ${o.geo?`<button class="btn2" data-show="${o.id}">${t('tr_show')}</button>`:''}
+    ${hasLoc?`<button class="btn2" data-show="${o.id}">${t('tr_show')}</button>`:''}
     <button class="${S.myOrg===o.id?'btnx':''}" data-join="${o.id}">${S.myOrg===o.id?t('tr_leave'):t('tr_join')}</button>
    </div>
   </div>`;
- }).join('');
+ }).join(''):`<p class="mut">${t('top_none')}</p>`);
  $('orgList').querySelectorAll('[data-top]').forEach(e=>e.onclick=()=>openTop(e.dataset.top));
  $('orgList').querySelectorAll('[data-join]').forEach(b=>b.onclick=()=>{const id=b.dataset.join;S.myOrg=S.myOrg===id?null:id;save();renderTerr();apiFetch('/api/territories/'+encodeURIComponent(id)+'/join',{method:'POST',body:JSON.stringify({deviceId:S.deviceId})}).then(j=>j&&j.ok&&apiBootstrap())});
- $('orgList').querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{const o=S.orgs.find(x=>x.id===b.dataset.show);go('map');setTimeout(()=>{orgLayer.clearLayers();const g=L.geoJSON(o.geo,{style:{color:'#7c3aed',weight:3,fillOpacity:.12}}).addTo(orgLayer);map.fitBounds(g.getBounds())},120)});
- const my=list.find(o=>o.id===S.myOrg),mc=$('myOrgCard');
- mc.innerHTML=`<h2>${t('tr_my')}</h2>`+(my?`<h3>${esc(tri(my.name))}</h3><p class="mut">${t('ty_'+my.type)} • ${D[my.d][li]}</p><div class="metrics"><div class="metric"><small>${t('trees_planted')}</small><strong>${fmt(my.trees)}</strong></div><div class="metric"><small>${t('tr_pts')}</small><strong>${fmt(my.score)}</strong></div></div><p>${t('tr_rank',list.indexOf(my)+1)}</p><button class="btnh" onclick="openReport()">${t('tr_rep')}</button>`:`<p class="mut">${t('tr_none')}</p>`)}
+ $('orgList').querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{const o=allOrgs().find(x=>x.id===b.dataset.show);if(!o)return;go('map');setTimeout(()=>{if(!map)return;if(o.geo){orgLayer.clearLayers();const g=L.geoJSON(o.geo,{style:{color:'#7c3aed',weight:3,fillOpacity:.12}}).addTo(orgLayer);map.fitBounds(g.getBounds())}else if(o.lat!=null&&o.lng!=null){map.setView([o.lat,o.lng],16);const mk=locMarkers[o.id];if(mk)mk.openPopup()}},140)});
+ const my=all.find(o=>o.id===S.myOrg),mc=$('myOrgCard');
+ mc.innerHTML=`<h2>${t('tr_my')}</h2>`+(my?`<h3>${esc(tri(my.name))}</h3><p class="mut">${t('ty_'+my.type)} • ${D[my.d][li]}</p><div class="metrics"><div class="metric"><small>${t('trees_planted')}</small><strong>${fmt(my.trees)}</strong></div><div class="metric"><small>${t('tr_pts')}</small><strong>${fmt(my.score)}</strong></div></div><p>${t('tr_rank',all.indexOf(my)+1)}</p><button class="btnh" onclick="openReport()">${t('tr_rep')}</button>`:`<p class="mut">${t('tr_none')}</p>`)}
 const fmtArea=a=>a>=1e4?(a/1e4).toFixed(2)+(lang==='en'?' ha':lang==='uz'?' ga':' га'):fmt(a)+(lang==='ru'?' м²':' m²');
-function saveOrg(){const n=$('oName').value.trim(),os=$('oStatus');os.style.display='block';if(!n){os.textContent=t('tr_need');return}
- const o={id:'u'+Date.now(),name:n,type:$('oType').value,d:+$('oDist').value,score:0,members:0,trees:0};
- if($('oPoly').checked&&poly){o.geo=poly.toGeoJSON();o.area=Math.round(area())}
- S.orgs.push(o);S.myOrg=o.id;save();os.textContent=t('tr_saved');$('oName').value='';renderTerr()}
+async function saveOrg(){const n=$('oName').value.trim(),os=$('oStatus');os.style.display='block';if(!n){os.textContent=t('tr_need');return}
+ const hasPoly=$('oPoly').checked&&poly,c=hasPoly?center():null;
+ const payload={deviceId:S.deviceId,name:n,type:$('oType').value,district:+$('oDist').value,lat:c?c.lat:null,lng:c?c.lon:null,polygonGeoJson:hasPoly?poly.toGeoJSON():undefined,areaSqm:hasPoly?Math.round(area()):null};
+ const j=await apiFetch('/api/territories',{method:'POST',body:JSON.stringify(payload)});
+ if(j&&j.ok&&j.territory){S.myOrg=j.territory.id;save(false);os.textContent=t('tr_saved');$('oName').value='';await apiBootstrap()}else{os.textContent=t('auth_err_net')}}
 
 /* ================= VOLUNTEERS ================= */
-function allEvents(){return (serverEvents||EV0).concat(S.events).sort((a,b)=>a.date<b.date?-1:1)}
+function allEvents(){const ids=new Set(serverEvents.map(e=>e.id));const extra=(S.events||[]).filter(e=>!ids.has(e.id));return serverEvents.concat(extra).sort((a,b)=>a.date<b.date?-1:1)}
 function renderVol(){const SK=['sk_plant','sk_water','sk_car','sk_media','sk_kids'];$('vOn').checked=S.vol.on;$('vAvail').value=S.vol.av;
  $('vSkills').innerHTML=SK.map(k=>`<label class="ck"><input type="checkbox" data-sk="${k}" ${S.vol.sk.includes(k)?'checked':''}> ${t(k)}</label>`).join('');
  $('vSkills').querySelectorAll('input').forEach(c=>c.onchange=()=>{S.vol.sk=[...$('vSkills').querySelectorAll('input:checked')].map(x=>x.dataset.sk);save()});
  const done=Object.keys(S.evDone),vd=S.hist.filter(h=>h.k==='h_vol').reduce((a,h)=>a+h.n,0);$('vStats').textContent=t('v_stats',done.length,vd);
  const loc=lang==='en'?'en-GB':lang==='uz'?'uz-UZ':'ru-RU';
- $('evList').innerHTML=allEvents().map(e=>{const j=!!S.evJoined[e.id],dn=!!S.evDone[e.id],taken=e.taken+(j?1:0),pct=Math.min(100,Math.round(100*taken/e.slots));let dt;try{dt=new Date(e.date+'T10:00:00').toLocaleDateString(loc,{day:'numeric',month:'short',year:'numeric'})}catch(x){dt=e.date}
+ const evs=allEvents();
+ $('evList').innerHTML=evs.length?evs.map(e=>{const j=!!S.evJoined[e.id],dn=!!S.evDone[e.id],taken=e.taken+(j?1:0),pct=Math.min(100,Math.round(100*taken/e.slots));let dt;try{dt=new Date(e.date+'T10:00:00').toLocaleDateString(loc,{day:'numeric',month:'short',year:'numeric'})}catch(x){dt=e.date}
   return `<div class="ecard">
    <div class="ecard-top">
     <div class="ecard-title">${esc(tri(e.n))}</div>
@@ -1813,44 +1811,39 @@ function renderVol(){const SK=['sk_plant','sk_water','sk_car','sk_media','sk_kid
    <div class="ecard-acts">
     ${dn?`<span class="pill">✓ ${t('v_done')}</span>`:j?`<button class="btnd" data-chk="${e.id}">${t('v_check')}</button><button class="btn2" data-j="${e.id}">${t('v_leave')}</button>`:`<button data-j="${e.id}" ${taken>=e.slots?'disabled':''}>${t('v_join')}</button>`}
    </div>
-  </div>`}).join('');
+  </div>`}).join(''):`<p class="mut">${t('top_none')}</p>`;
  $('evList').querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{const id=b.dataset.j;if(S.evJoined[id])delete S.evJoined[id];else S.evJoined[id]=1;save();renderVol();apiFetch('/api/events/'+encodeURIComponent(id)+'/join',{method:'POST',body:JSON.stringify({deviceId:S.deviceId})}).then(j=>j&&j.ok&&apiBootstrap())});
  $('evList').querySelectorAll('[data-chk]').forEach(b=>b.onclick=()=>{evFor=b.dataset.chk;evFile.click()})}
 let evFor=null;const evFile=document.createElement('input');evFile.type='file';evFile.accept='image/*';
 evFile.onchange=async()=>{const f=evFile.files[0];evFile.value='';const e=allEvents().find(x=>x.id===evFor);if(!f||!e)return;const im=await loadImg(f),cv=toCanvas(im,160),A=analyze(cv);
  if(isDup(ahash(cv))){toast(t('a_dup'));return}if(A.dark||!A.sharp){toast(A.dark?t('a_dark'):t('a_blur'));return}
  S.evDone[e.id]=Date.now();seasonAdd('events',1);addDrops(e.rew,'h_vol');renderVol();apiFetch('/api/events/'+encodeURIComponent(e.id)+'/join',{method:'POST',body:JSON.stringify({deviceId:S.deviceId,checkIn:true})})};
-function saveEvent(){const n=$('eName').value.trim(),d=$('eDate').value;if(!n||!d){toast(t('tr_need'));return}S.events.push({id:'ue'+Date.now(),date:d,d:+$('eDist').value,n,slots:Math.max(2,+$('eSlots').value||10),taken:0,rew:Math.max(5,Math.min(100,+$('eRew').value||30))});save();$('eName').value='';toast(t('v_created'));renderVol()}
+async function saveEvent(){const n=$('eName').value.trim(),d=$('eDate').value;if(!n||!d){toast(t('tr_need'));return}const j=await apiFetch('/api/events',{method:'POST',body:JSON.stringify({title:n,district:+$('eDist').value,date:d,maxSpots:Math.max(2,+$('eSlots').value||10),rewardDrops:Math.max(5,Math.min(100,+$('eRew').value||30))})});if(j&&j.ok){$('eName').value='';toast(t('v_created'));await apiBootstrap()}else{toast(t('auth_err_net'))}}
 
 /* ================= RANK ================= */
 let rankMode='people',rvPick=0;
-const REV0=[["Malika S.",5,["Теперь весь класс соревнуется, кто больше посадит. Серийчик — отличная идея!","Endi butun sinf kim ko‘proq ekishini musobaqa qilmoqda. Seriyacha — zo‘r g‘oya!","Now our whole class competes to plant more. The streak sprout is a great idea!"],"2026-11-28"],
- ["Rustam K.",4,["Тепловая карта наглядная, хочется больше видов растений в подборе.","Issiqlik xaritasi tushunarli, ko‘proq o‘simlik turlari bo‘lsa yaxshi.","The heat map is clear; I’d like more plant species in the picker."],"2026-11-24"],
- ["Feruza A.",5,["Показала родителям 3D «До/После» — сразу согласились на хашар во дворе.","Ota-onamga 3D «Oldin/Keyin»ni ko‘rsatdim — darhol hovlida hasharga rozi bo‘lishdi.","Showed my parents the 3D Before/After — they agreed to a yard hashar right away."],"2026-11-20"],
- ["Bobur T.",3,["Идея классная, но хочется общий рейтинг с друзьями онлайн.","G‘oya ajoyib, lekin do‘stlar bilan onlayn reyting kerak.","Great idea, but I want an online leaderboard with friends."],"2026-11-15"],
- ["Nodira Q.",5,["Биолог подсказал, почему желтеет вяз. Полезно!","Biolog qayrag‘och nega sarg‘ayayotganini aytdi. Foydali!","The Biologist explained why my elm was yellowing. Useful!"],"2026-11-10"]];
 const stars=n=>'★'.repeat(n)+'☆'.repeat(5-n);
-function reviewsHTML(){const all=REV0.map(r=>({n:r[0],s:r[1],x:r[2][li],d:r[3],demo:1}));if(S.myReview)all.unshift({n:S.user.name,s:S.myReview.s,x:S.myReview.x,d:dstr(S.myReview.t)});
- const avg=all.reduce((a,r)=>a+r.s,0)/all.length,dist=[5,4,3,2,1].map(v=>all.filter(r=>r.s===v).length);
+function reviewsHTML(){const all=serverReviews.map(r=>({n:r.userName,s:r.rating,x:r.text,d:dstr(r.createdAt),you:S.user&&r.userName===S.user.name}));
+ if(S.myReview&&!all.some(r=>r.you&&r.x===S.myReview.x))all.unshift({n:S.user?S.user.name:'Guest',s:S.myReview.s,x:S.myReview.x,d:dstr(S.myReview.t),you:true});
+ const avg=all.length?all.reduce((a,r)=>a+r.s,0)/all.length:0,dist=[5,4,3,2,1].map(v=>all.filter(r=>r.s===v).length);
  return `<div class="split revsplit"><div><div class="flex" style="gap:18px"><div class="big">${avg.toFixed(1)}</div><div><div style="color:#f2a516;font-size:22px">${stars(Math.round(avg))}</div><div class="mut">${t('rv_avg',avg.toFixed(1),all.length)}</div></div></div>`+
- dist.map((c,i)=>`<div class="flex" style="gap:8px;margin-top:6px;flex-wrap:nowrap"><span style="width:14px">${5-i}</span><div class="bar" style="flex:1"><i style="width:${100*c/all.length}%;background:#f2a516"></i></div><span class="mut" style="width:18px">${c}</span></div>`).join('')+
- `<div style="margin-top:14px">${all.map(r=>`<div class="item" style="align-items:flex-start"><div class="grow"><b>${esc(r.n)}</b> <span style="color:#f2a516">${stars(r.s)}</span> ${r.demo?`<span class="pill g">${t('rv_sample')}</span>`:`<span class="pill">${t('rv_you')}</span>`}<div>${esc(r.x)}</div><div class="mut">${esc(r.d)}</div></div></div>`).join('')}</div></div>`+
- `<div class="card" style="background:#f6faf5;box-shadow:none"><h3>${t('rv_your')}</h3><div id="rvStars" style="font-size:34px;color:#f2a516;cursor:pointer;user-select:none">${[1,2,3,4,5].map(i=>`<span data-s="${i}" role="button" tabindex="0" style="padding:2px">${i<=rvPick?'★':'☆'}</span>`).join('')}</div><textarea id="rvText" rows="4" placeholder="${esc(t('rv_ph'))}">${esc(S.myReview?S.myReview.x:'')}</textarea><button id="rvSend" style="margin-top:10px">${S.myReview?t('rv_upd'):t('rv_send')}</button><p class="mut">${t('rv_demo')}</p></div></div>`}
-function membersOrg(o){let arr=[];if(!String(o.id).startsWith('u')){const n=Math.min(12,Math.max(3,Math.round(o.members/8))),seed=[...o.id].reduce((a,c)=>a+c.charCodeAt(0),0)*7,ws=[];for(let i=0;i<n;i++)ws.push(Math.pow(rnd(seed+i*13),2)+.05);const sum=ws.reduce((a,b)=>a+b,0),base=o.trees-((S.joined[o.id]||{t:0}).t);
-  arr=ws.map((w,i)=>({n:genName(seed+i*31),tr:Math.round(base*.85*w/sum),av:AV[Math.floor(rnd(seed+i*3)*14)].id}))}
- if(S.myOrg===o.id)arr.push({n:S.user.name,tr:(S.joined[o.id]||{t:0}).t,av:S.user.av,me:1});return arr.sort((a,b)=>b.tr-a.tr)}
-function membersDist(d){const arr=PEOPLE.filter(p=>p[1]===d).map(p=>({n:p[0],tr:p[2],av:p[3]}));for(let i=0;i<5;i++)arr.push({n:genName(d*97+i*17),tr:Math.round(rnd(d*5+i)*60),av:AV[Math.floor(rnd(d+i*7)*14)].id});if(S.user.d===d)arr.push({n:S.user.name,tr:S.trees,av:S.user.av,me:1});return arr.sort((a,b)=>b.tr-a.tr)}
+ dist.map((c,i)=>`<div class="flex" style="gap:8px;margin-top:6px;flex-wrap:nowrap"><span style="width:14px">${5-i}</span><div class="bar" style="flex:1"><i style="width:${all.length?100*c/all.length:0}%;background:#f2a516"></i></div><span class="mut" style="width:18px">${c}</span></div>`).join('')+
+ `<div style="margin-top:14px">${all.length?all.map(r=>`<div class="item" style="align-items:flex-start"><div class="grow"><b>${esc(r.n)}</b> <span style="color:#f2a516">${stars(r.s)}</span> ${r.you?`<span class="pill">${t('rv_you')}</span>`:''}<div>${esc(r.x)}</div><div class="mut">${esc(r.d)}</div></div></div>`).join(''):`<p class="mut">${t('top_none')}</p>`}</div></div>`+
+ `<div class="card" style="background:#f6faf5;box-shadow:none"><h3>${t('rv_your')}</h3><div id="rvStars" style="font-size:34px;color:#f2a516;cursor:pointer;user-select:none">${[1,2,3,4,5].map(i=>`<span data-s="${i}" role="button" tabindex="0" style="padding:2px">${i<=rvPick?'★':'☆'}</span>`).join('')}</div><textarea id="rvText" rows="4" placeholder="${esc(t('rv_ph'))}">${esc(S.myReview?S.myReview.x:'')}</textarea><button id="rvSend" style="margin-top:10px">${S.myReview?t('rv_upd'):t('rv_send')}</button></div></div>`}
+function membersOrg(o){const arr=serverLeaderboard.filter(u=>Array.isArray(u.terrIds)&&u.terrIds.includes(o.id)).map(u=>({n:u.name,tr:u.tr,av:u.av}));
+ if(S.myOrg===o.id&&S.user)arr.push({n:S.user.name,tr:S.trees,av:S.user.av,me:1});return arr.sort((a,b)=>b.tr-a.tr)}
+function membersDist(d){const arr=serverLeaderboard.filter(u=>u.d===d).map(u=>({n:u.name,tr:u.tr,av:u.av}));if(S.user&&S.user.d===d)arr.push({n:S.user.name,tr:S.trees,av:S.user.av,me:1});return arr.sort((a,b)=>b.tr-a.tr)}
 function openTop(key){const[k,v]=key.split(':');let title,arr;if(k==='o'){const o=allOrgs().find(z=>z.id===v);if(!o)return;title=t('top_org',tri(o.name));arr=membersOrg(o)}else{const d=+v;title=t('top_dist',D[d][li]);arr=membersDist(d)}
  const h=arr.length?arr.map((p,n)=>`<div class="item"><b style="width:22px;text-align:center">${n+1}</b>${avHTML(p.av)}<div class="grow"><b>${esc(p.n)}${p.me?' ('+t('you')+')':''}</b><div class="mut">${t('rank'+rankOf(p.tr))}</div></div><span class="pill">🌳 ${fmt(p.tr)}</span>${p.me?'':`<button class="btn2" data-dm="${n}" style="min-height:38px;padding:6px 10px" aria-label="chat">💬</button>`}</div>`).join(''):`<p class="mut">${t('top_none')}</p>`;
- modal(title,h+`<p class="mut">${t('top_note')}</p>`);$('mmB').querySelectorAll('[data-dm]').forEach(b=>b.onclick=()=>{const p=arr[+b.dataset.dm];closeM('mMsg');openDM(p.n,p.av)})}
+ modal(title,h);$('mmB').querySelectorAll('[data-dm]').forEach(b=>b.onclick=()=>{const p=arr[+b.dataset.dm];closeM('mMsg');openDM(p.n,p.av)})}
 function renderRank(){if(!S.user)return;const r=rankOf(S.trees);
  $('myRank').innerHTML=`<div class="flex" style="gap:16px">${avHTML(S.user.av,72)}<div class="grow"><div class="mut">${t('ps_rank')} ${r+1}/10</div><div class="big">${t('rank'+r)}</div><div class="mut" style="margin-top:6px">🌳 ${S.trees} · 💧 ${fmt(S.drops)}</div></div></div>`+(r<9?`<div style="margin-top:12px"><div class="bar"><i style="width:${Math.round(100*(S.trees-RANKS[r])/(RANKS[r+1]-RANKS[r]))}%"></i></div><p class="mut">${t('rk_next',t('rank'+(r+1)),RANKS[r+1]-S.trees)}</p></div>`:`<p>${t('rk_max')}</p>`);
  $('ladder').innerHTML=RANKS.map((v,i)=>`<div class="rk ${i===r?'on':i<r?'done':''}"><div style="font-size:20px">${['🌰','🌱','🔍','🤝','📣','🛡','🎓','🌍','⭐','👑'][i]}</div><b>${t('rank'+i)}</b>${t('rk_from',v)}</div>`).join('');
  document.querySelectorAll('#segRank button').forEach(b=>b.classList.toggle('on',b.dataset.m===rankMode));
  let h='',people=[];
- if(rankMode==='people'){people=(serverLeaderboard||PEOPLE).map(p=>({n:p[0],d:p[1],tr:p[2],av:p[3]})).concat([{n:S.user.name,d:S.user.d,tr:S.trees,av:S.user.av,me:1}]).sort((a,b)=>b.tr-a.tr||(b.me?1:-1));
+ if(rankMode==='people'){people=serverLeaderboard.map(u=>({n:u.name,d:u.d,tr:u.tr,av:u.av})).concat([{n:S.user.name,d:S.user.d,tr:S.trees,av:S.user.av,me:1}]).sort((a,b)=>b.tr-a.tr||(b.me?1:-1));
   h=people.map((p,i)=>`<div class="item" style="${p.me?'background:#eef8ee;border-radius:12px;padding-inline:8px':''}"><b style="width:26px;text-align:center">${i+1}</b>${avHTML(p.av)}<div class="grow"><b>${esc(p.n)}${p.me?' ('+t('you')+')':''}</b><div class="mut">${t('rank'+rankOf(p.tr))} · ${D[p.d][li]}</div></div><span class="pill">🌳 ${fmt(p.tr)}</span>${p.me?'':`<button class="btn2" data-dm="${i}" style="min-height:38px;padding:6px 10px" aria-label="chat">💬</button>`}</div>`).join('')}
- else if(rankMode==='dist'){const sc=D.map((_,i)=>({i,s:0,tr:0}));allOrgs().forEach(o=>{sc[o.d].s+=o.score;sc[o.d].tr+=o.trees});PEOPLE.forEach(p=>{sc[p[1]].s+=p[2]*5;sc[p[1]].tr+=p[2]});sc[S.user.d].s+=S.trees*5;sc[S.user.d].tr+=S.trees;sc.sort((a,b)=>b.s-a.s);const mx=sc[0].s||1;
+ else if(rankMode==='dist'){const sc=D.map((_,i)=>({i,s:0,tr:0}));allOrgs().forEach(o=>{sc[o.d].s+=o.score;sc[o.d].tr+=o.trees});serverLeaderboard.forEach(u=>{sc[u.d].s+=u.tr*5;sc[u.d].tr+=u.tr});sc[S.user.d].s+=S.trees*5;sc[S.user.d].tr+=S.trees;sc.sort((a,b)=>b.s-a.s);const mx=sc[0].s||1;
   h=`<p class="mut">${t('top_tap')}</p>`+sc.map((d,n)=>`<div class="item clk" data-top="d:${d.i}" role="button" tabindex="0"><b style="width:26px;text-align:center">${n+1}</b><div class="grow"><b>${D[d.i][li]} ›</b><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100*d.s/mx)}%"></i></div></div><span class="pill">🌳 ${fmt(d.tr)}</span><span class="pill b">${fmt(d.s)} ${t('tr_pts')}</span></div>`).join('')}
  else if(rankMode==='orgs'){h=`<p class="mut">${t('top_tap')}</p>`+orgRank().map((o,i)=>`<div class="item clk" data-top="o:${o.id}" role="button" tabindex="0"><b style="width:26px;text-align:center">${i+1}</b><div class="grow"><b>${esc(tri(o.name))} ›</b><div class="mut">${t('ty_'+o.type)} · ${D[o.d][li]}</div></div><span class="pill">🌳 ${fmt(o.trees)}</span><span class="pill b">${fmt(o.score)} ${t('tr_pts')}</span></div>`).join('')}
  else h=reviewsHTML();
@@ -1939,16 +1932,13 @@ function renderView(v){({feed:renderFeed,chat:renderChats,home:renderHome,game:r
 function renderAll(){renderTop();renderView(cur);if(cur!=='home')renderHome()}
 
 /* ================= CHATS ================= */
-const FN=[['Malika',1],['Sardor',0],['Gulnora',1],['Rustam',0],['Zarina',1],['Ulug‘bek',0],['Feruza',1],['Bobur',0],['Nodira',1],['Javlon',0],['Shoira',1],['Islom',0],['Munisa',1],['Doniyor',0],['Sitora',1],['Akmal',0]];
-const LN=['Karimov','Rahimov','Yusupov','Aliyev','Nazarov','Tursunov','Sobirov','Ergashev','Hasanov','Mirzayev','Qodirov','Usmonov'];
-function genName(seed){const f=FN[Math.floor(rnd(seed+.3)*FN.length)],l=LN[Math.floor(rnd(seed+7.7)*LN.length)];return f[0]+' '+l+(f[1]?'a':'')}
 let chatOpen=null,chatTyping={};
 const lastT=c=>c.msgs.length?c.msgs[c.msgs.length-1].t:0;
 const msgText=m=>m.x?t(m.x):m.txt;
-function ensureChats(){const C=S.chats,now=Date.now();
- if(!C.c_all)C.c_all={id:'c_all',type:'group',tk:'ch_all',av:'tree',members:1240,unread:3,msgs:[{f:'Madina Yusupova',x:'cs1',t:now-18e6},{f:'Aziz Karimov',x:'cs2',t:now-16e6},{f:'Dilnoza Rahimova',x:'cs3',t:now-11e6}]};
- if(S.myOrg){const o=allOrgs().find(z=>z.id===S.myOrg),id='org_'+S.myOrg;if(o&&!C[id])C[id]={id,type:'group',org:S.myOrg,av:'sun',members:o.members,unread:1,msgs:[{f:genName(String(o.id).length*11),x:'cs4',t:now-36e5}]}}
- allEvents().forEach(e=>{const id='ev_'+e.id;if(S.evJoined[e.id]&&!C[id])C[id]={id,type:'group',ev:e.id,av:'drop',members:e.taken+1,unread:1,msgs:[{f:genName(e.id.length*5+3),x:'cs5',t:now-18e5}]}});save()}
+function ensureChats(){const C=S.chats;
+ if(!C.c_all)C.c_all={id:'c_all',type:'group',tk:'ch_all',av:'tree',members:serverLeaderboard.length+(S.user?1:0),unread:0,msgs:[]};
+ if(S.myOrg){const o=allOrgs().find(z=>z.id===S.myOrg),id='org_'+S.myOrg;if(o&&!C[id])C[id]={id,type:'group',org:S.myOrg,av:'sun',members:o.members,unread:0,msgs:[]}}
+ allEvents().forEach(e=>{const id='ev_'+e.id;if(S.evJoined[e.id]&&!C[id])C[id]={id,type:'group',ev:e.id,av:'drop',members:e.taken+1,unread:0,msgs:[]}});save(false)}
 function chatTitle(c){if(c.tk)return t(c.tk);if(c.org){const o=allOrgs().find(z=>z.id===c.org);return t('ch_org',o?tri(o.name):'')}if(c.ev){const e=allEvents().find(z=>z.id===c.ev);return t('ch_ev',e?tri(e.n):'')}return c.title}
 function renderChats(){if(!S.user)return;ensureChats();const list=Object.values(S.chats).sort((a,b)=>lastT(b)-lastT(a));
  $('chatList').innerHTML=`<h2>${t('ch_title')}</h2><p class="mut">${t('ch_hint')}</p>`+list.map(c=>{const m=c.msgs[c.msgs.length-1];return `<div class="item chi ${chatOpen===c.id?'on':''}" data-c="${esc(c.id)}" role="button" tabindex="0">${avHTML(c.av)}<div class="grow" style="overflow:hidden"><b>${esc(chatTitle(c))}</b><div class="mut" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${m?esc((m.me?t('you')+': ':m.f?m.f.split(' ')[0]+': ':'')+msgText(m)):'—'}</div></div>${c.unread?`<span class="pill h">${c.unread}</span>`:''}</div>`}).join('');
@@ -1965,30 +1955,37 @@ function renderConv(){const c=chatOpen&&S.chats[chatOpen],b=$('chatConv');if(!c)
  b.innerHTML=`<div class="flex" style="margin-bottom:10px;flex-wrap:nowrap"><button class="btn2 chback" id="chBack">${t('ch_back')}</button>${avHTML(c.av)}<div class="grow" style="overflow:hidden"><b>${esc(chatTitle(c))}</b><div class="mut">${isTyp?t('ch_typing'):(c.type==='dm'?t('ch_dm'):t('ch_members',fmt(c.members||0)))}</div></div></div><div class="chat" id="chLog">${c.msgs.map(renderMsg).join('')}${isTyp?`<div class="msg bot"><span class="typing"><i></i><i></i><i></i></span></div>`:''}</div><div class="flex" style="margin-top:10px;flex-wrap:nowrap"><input id="chIn" style="flex:1" placeholder="${esc(t('ch_ph'))}" maxlength="500"><button id="chSend">${t('send')}</button></div>`;
  const log=$('chLog');log.scrollTop=log.scrollHeight;
  $('chBack').onclick=()=>{chatOpen=null;$('chatWrap').classList.remove('open');renderChats()};
- const send=()=>{const v=$('chIn').value.trim();if(!v)return;const tmpId='tmp_'+Date.now()+'_'+Math.random().toString(36).slice(2,6);const opt={id:tmpId,me:1,av:S.user?S.user.av:'sprout',txt:v,t:Date.now(),pending:true};c.msgs.push(opt);c.msgs=c.msgs.slice(-200);save();renderChats();const i=$('chIn');if(i)i.focus();apiFetch('/api/chats/'+encodeURIComponent(c.id)+'/messages',{method:'POST',body:JSON.stringify({userId:S.userId||undefined,deviceId:S.deviceId,senderName:S.user?S.user.name:'Guest',text:v,title:chatTitle(c)})}).then(j=>{if(j&&j.ok&&j.message){apiOnline=true;const idx=c.msgs.findIndex(x=>x.id===tmpId);if(idx>=0){c.msgs[idx].id=j.message.id;c.msgs[idx].t=new Date(j.message.createdAt).getTime();c.msgs[idx].pending=false;save(false);if(cur==='chat'&&chatOpen===c.id)renderConv()}}else{opt.pending=false;botReply(c.id,v)}})};
+ const send=()=>{const v=$('chIn').value.trim();if(!v)return;const tmpId='tmp_'+Date.now()+'_'+Math.random().toString(36).slice(2,6);const opt={id:tmpId,me:1,av:S.user?S.user.av:'sprout',txt:v,t:Date.now(),pending:true};c.msgs.push(opt);c.msgs=c.msgs.slice(-200);save();renderChats();const i=$('chIn');if(i)i.focus();apiFetch('/api/chats/'+encodeURIComponent(c.id)+'/messages',{method:'POST',body:JSON.stringify({userId:S.userId||undefined,deviceId:S.deviceId,senderName:S.user?S.user.name:'Guest',text:v,title:chatTitle(c)})}).then(j=>{if(j&&j.ok&&j.message){apiOnline=true;const idx=c.msgs.findIndex(x=>x.id===tmpId);if(idx>=0){c.msgs[idx].id=j.message.id;c.msgs[idx].t=new Date(j.message.createdAt).getTime();c.msgs[idx].pending=false;save(false);if(cur==='chat'&&chatOpen===c.id)renderConv()}}else{opt.pending=false;toast(t('auth_err_net'))}})};
  $('chSend').onclick=send;$('chIn').onkeydown=e=>{if(e.key==='Enter')send()}}
-function botReply(id,q){const s=q.toLowerCase();const k=/привет|здрав|salom|assalom|\bhi\b|hello|hey/.test(s)?'cr_hi':/посад|дерев|ekish|daraxt|plant|tree/.test(s)?'cr_plant':/помо|yordam|help/.test(s)?'cr_help':s.includes('?')?'cr_q':['cr_d1','cr_d2','cr_d3'][Math.floor(Math.random()*3)];
- chatTyping[id]=true;if(cur==='chat'&&chatOpen===id)renderConv();
- setTimeout(()=>{chatTyping[id]=false;const c=S.chats[id];if(!c)return;const f=c.type==='dm'?c.title:genName(Math.floor(Math.random()*999));c.msgs.push({f,x:k,t:Date.now()});if(!(cur==='chat'&&chatOpen===id))c.unread=(c.unread||0)+1;save();if(cur==='chat')renderChats();else toast('💬 '+f)},1100+Math.random()*1000)}
 function openDM(name,av){const id='dm_'+name.replace(/[^\wА-яЁё‘]+/g,'_');if(!S.chats[id])S.chats[id]={id,type:'dm',title:name,av:av||'leaf',msgs:[],unread:0};save();go('chat');openChat(id)}
 window.openDM=openDM;
 
 /* ================= MAP (from prototype) ================= */
-let map,drawn,planted,orgLayer,poly=null,greenPct=null,rows=[],heatImg=null,heatOn=false;
+let map,drawn,planted,orgLayer,locationsLayer,locMarkers={},poly=null,greenPct=null,rows=[],heatImg=null,heatOn=false;
 function geometry(){if(!poly)return null;return turf.feature(poly.toGeoJSON().geometry)}
 function area(){return geometry()?turf.area(geometry()):0}
 function center(){if(!poly)return{lat:41.3111,lon:69.2797};const c=turf.centroid(geometry()).geometry.coordinates;return{lon:c[0],lat:c[1]}}
 function updateArea(){const a=area();$('area').textContent=a?fmtArea(a):'—';const gTxt=greenPct===null?'—':greenPct.toFixed(1)+'%';$('green').textContent=gTxt;if($('ndviVal'))$('ndviVal').textContent=gTxt;if($('ndviBar'))$('ndviBar').style.width=(greenPct===null?0:Math.max(4,Math.min(100,greenPct)))+'%';if(a)st('mapstatus','ms_sel',fmt(a));else st('mapstatus','ms_none')}
 function resetArea(){planted.clearLayers();greenPct=null;$('green').textContent='—';st('ndvistatus','nd_new');$('temp').textContent='—';$('count').textContent='0';updateArea();V3.built=false;if(heatOn)drawHeat()}
+function renderMapLocations(){if(!map||!locationsLayer)return;locationsLayer.clearLayers();locMarkers={};
+ allOrgs().forEach(o=>{if(o.lat==null||o.lng==null)return;
+  const isSch=o.type==='school';
+  const m=L.circleMarker([o.lat,o.lng],{radius:6,color:isSch?'#14532d':'#1e3a8a',fillColor:isSch?'#22c55e':'#3b82f6',fillOpacity:.88,weight:1.5});
+  const nm=esc(tri(o.name)),dn=esc((D[o.d]||D[0])[li]),tp=esc(t('ty_'+o.type));
+  m.bindPopup(`<div style="min-width:170px"><b>${isSch?'🏫':'🏢'} ${nm}</b><br><small>${tp} · ${dn}</small><br><small>🌳 ${fmt(o.trees)} · 👥 ${fmt(o.members)} · ${fmt(o.score)} ${t('tr_pts')}</small></div>`);
+  m.addTo(locationsLayer);locMarkers[o.id]=m;
+ });
+}
 function initMap(){if(map)return;if(!window.L||!window.turf){st('mapstatus','nolib');return}
  map=L.map('map').setView([41.3111,69.2797],12);
  const osm=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap'}).addTo(map),sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{attribution:'Imagery © Esri'});
- L.control.layers({[t('m_streets')]:osm,[t('m_sat')]:sat}).addTo(map);
- drawn=new L.FeatureGroup().addTo(map);planted=new L.LayerGroup().addTo(map);orgLayer=new L.FeatureGroup().addTo(map);
+ drawn=new L.FeatureGroup().addTo(map);planted=new L.LayerGroup().addTo(map);orgLayer=new L.FeatureGroup().addTo(map);locationsLayer=new L.LayerGroup().addTo(map);
+ L.control.layers({[t('m_streets')]:osm,[t('m_sat')]:sat},{'🏫 Школы и локации':locationsLayer}).addTo(map);
  map.addControl(new L.Control.Draw({draw:{polygon:{allowIntersection:false,shapeOptions:{color:'#e6a23c'}},rectangle:{shapeOptions:{color:'#e6a23c'}},polyline:false,circle:false,circlemarker:false,marker:false},edit:{featureGroup:drawn}}));
  map.on(L.Draw.Event.CREATED,e=>{drawn.clearLayers();poly=e.layer;drawn.addLayer(poly);resetArea();map.fitBounds(poly.getBounds())});
  map.on(L.Draw.Event.EDITED,()=>resetArea());map.on(L.Draw.Event.DELETED,()=>{poly=null;resetArea()});
  map.on('moveend',()=>{if(heatOn)drawHeat()});
+ renderMapLocations();
  st('mapstatus','ms_start')}
 $('clear').onclick=()=>{if(!planted)return;planted.clearLayers();$('count').textContent='0';V3.built=false;if(heatOn)drawHeat()};
 async function weather(){if(!poly){toast(t('first_area'));return}const c=center();st('weatherstatus','w_load');
@@ -2390,7 +2387,7 @@ if($('btnCopyApkLink'))$('btnCopyApkLink').onclick=async()=>{const cfg=APK_VARIA
 syncApkSelectionUI();
 probeApkSize();
 
-let lnCountersAnimated=false,lnStatsData={treesPlanted:768,participants:583,districtsCount:12,avgNdvi:24.8};
+let lnCountersAnimated=false,lnStatsData={treesPlanted:0,participants:0,districtsCount:12,avgNdvi:0};
 function animateLandingCounter(el){
  if(!el)return;const target=parseFloat(el.dataset.target||'0')||0,dec=+(el.dataset.dec||0),suf=el.dataset.suf||'';
  const fmtVal=v=>dec?v.toFixed(dec)+suf:fmt(Math.round(v))+suf;
@@ -2404,7 +2401,7 @@ function applyLandingStats(st){
  if($('lnCntTrees'))$('lnCntTrees').dataset.target=lnStatsData.treesPlanted;
  if($('lnCntUsers'))$('lnCntUsers').dataset.target=lnStatsData.participants;
  if($('lnCntDist'))$('lnCntDist').dataset.target=lnStatsData.districtsCount||12;
- if($('lnCntNdvi'))$('lnCntNdvi').dataset.target=lnStatsData.avgNdvi||24.8;
+ if($('lnCntNdvi'))$('lnCntNdvi').dataset.target=lnStatsData.avgNdvi||0;
  if(lnCountersAnimated){[$('lnCntTrees'),$('lnCntUsers'),$('lnCntDist'),$('lnCntNdvi')].forEach(animateLandingCounter)}
 }
 async function fetchLandingStats(){const j=await apiFetch('/api/bootstrap?public=1');if(j&&j.ok&&j.stats)applyLandingStats(j.stats)}

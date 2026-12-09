@@ -2,6 +2,10 @@
   "appId": "uz.urbanheat.ai",
   "appName": "UrbanHeatAI",
   "webDir": "www",
+  "server": {
+    "url": "https://urbanheatai.vercel.app",
+    "cleartext": false
+  },
   "backgroundColor": "#0b3d2e",
   "android": { "allowMixedContent": false },
   "ios": { "contentInset": "never" }
